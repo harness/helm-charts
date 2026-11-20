@@ -13,6 +13,9 @@ dependencies:
 - name: registry-processor
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.95.3
+- name: artifact-registry-ui
+  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  version: 1.20.0
 description: A Helm chart for Harness Artifact Registry
 name: ar
 type: application
