@@ -141,6 +141,7 @@ modules:
       - kaniko
       - kaniko-acr
       - kaniko-ecr
+      - kaniko-gar
       - artifactory
       - gcs
       - cache
