@@ -14,6 +14,14 @@ sto-core:
           RESOURCE_HIERARCHY_SERVICE_SECRET: jwtNextGenManagerSecret
   config:
     RHS_ENABLED: "true"
+    SCS_REMEDIATION_AGENT_IMAGE: "harnesssecure/scs-remediation-agent:latest"
+    SCS_REMEDIATION_TOOLCHAIN_IMAGE: "harnesssecure/scs-remediation-toolchain:latest"
+    FP_TRIAGE_PRE_PLUGIN_IMAGE: "harnesssecure/fp-triage-pre-plugin:latest"
+    FP_TRIAGE_POST_PLUGIN_IMAGE: "harnesssecure/fp-triage-post-plugin:latest"
+    REMEDIATION_PRE_PLUGIN_IMAGE: "harnesssecure/remediation-pre-plugin:latest"
+    REMEDIATION_POST_PLUGIN_IMAGE: "harnesssecure/remediation-post-plugin:latest"
+    SCA_DEDUP_PRE_PLUGIN_IMAGE: "harnesssecure/sca-dedup-pre-plugin:latest"
+    SCA_DEDUP_POST_PLUGIN_IMAGE: "harnesssecure/sca-dedup-post-plugin:latest"
   migrationPostgres:
     image:
       repository: "harnesssecure/postgresql"
