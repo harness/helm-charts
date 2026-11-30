@@ -14,6 +14,9 @@ dependencies:
 - name: delegate-proxy
   repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
   version: 1.12.0
+- name: fme-proxy
+  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  version: 1.10.0
 - name: gateway
   repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
   version: 1.79.0
@@ -77,5 +80,5 @@ dependencies:
 - name: resource-hierarchy-service
   repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
   version: 1.63.0
-digest: sha256:f4145376f5264319a7b1cabb9d07ab0648e8bf86662768466bc108e23be0cec8
-generated: "2026-11-26T14:30:00.899556889Z"
+digest: sha256:738a150ce753a7b826993b974e8ccc66595cd5074378f3cce03a00c6055ac539
+generated: "2026-11-30T11:58:55.520687-05:00"
