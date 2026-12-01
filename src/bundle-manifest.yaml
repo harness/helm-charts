@@ -142,6 +142,7 @@ modules:
       - kaniko-acr
       - kaniko-ecr
       - kaniko-gar
+      - kaniko-gcr
       - artifactory
       - gcs
       - cache
@@ -150,9 +151,11 @@ modules:
       - buildx-acr
       - buildx-ecr
       - buildx-gar
+      - buildx-gcr
       - docker
       - ecr
       - gar
+      - gcr
       - acr
       - har-plugin
 
