@@ -8,11 +8,11 @@ A Helm chart for Harness CODE
 
 | Repository | Name | Version |
 |------------|------|---------|
-| oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts | code-api | 1.110.2 |
-| oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts | code-githa | 1.110.0 |
-| oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts | code-gitrpc | 1.110.0 |
-| oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts | code-search | 1.110.0 |
-| oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts | code-ui | 1.96.2 |
+| oci://harness0.harness.io/oci/harness-helm-artifacts | code-api | 1.110.2 |
+| oci://harness0.harness.io/oci/harness-helm-artifacts | code-githa | 1.110.0 |
+| oci://harness0.harness.io/oci/harness-helm-artifacts | code-gitrpc | 1.110.0 |
+| oci://harness0.harness.io/oci/harness-helm-artifacts | code-search | 1.110.0 |
+| oci://harness0.harness.io/oci/harness-helm-artifacts | code-ui | 1.96.2 |
 
 ## Values
 

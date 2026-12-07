@@ -1,9 +1,9 @@
 dependencies:
 - name: ci-manager
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.165.12
 - name: ti-service
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.82.2
-digest: sha256:16c793ec6c226e3c6de244ac03719a6afd088ca01a2ed284e5e611b051add269
+digest: sha256:6b7ef0a4177ee139459fd665402616ba8126a885b1434beb7f44ee966318c1bf
 generated: "2026-11-26T14:30:11.64554003Z"

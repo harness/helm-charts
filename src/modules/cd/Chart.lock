@@ -1,6 +1,6 @@
 dependencies:
 - name: gitops
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.70.3
-digest: sha256:22c04775ce5c6a5b800e4cfd1b4f0b75140f14bb8b9743b315171f5bc1ea84d3
+digest: sha256:fb84269a1173c611c2ebd0572435775c71b317e71a66816e1d4b711238c3a3dd
 generated: "2026-11-26T14:29:53.780356683Z"

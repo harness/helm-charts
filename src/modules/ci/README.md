@@ -8,8 +8,8 @@ A Helm chart for Kubernetes
 
 | Repository | Name | Version |
 |------------|------|---------|
-| oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts | ci-manager | 1.165.12 |
-| oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts | ti-service | 1.82.2 |
+| oci://harness0.harness.io/oci/harness-helm-artifacts | ci-manager | 1.165.12 |
+| oci://harness0.harness.io/oci/harness-helm-artifacts | ti-service | 1.82.2 |
 
 ## Values
 

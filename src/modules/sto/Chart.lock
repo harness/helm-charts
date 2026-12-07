@@ -1,9 +1,9 @@
 dependencies:
 - name: sto-core
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.219.0
 - name: ticket-service
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.17.0
-digest: sha256:911b54f36dbe2dd402a4c20cfda4f44a167a5fe86480239feda95ffda06b971f
+digest: sha256:eb563b48ce0d4f352665ce0d5000f87db37ccf3315c2d7f1e32667594ed8081f
 generated: "2026-11-26T14:30:07.026749548Z"

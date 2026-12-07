@@ -8,9 +8,9 @@ Helm chart for Harness SRM
 
 | Repository | Name | Version |
 |------------|------|---------|
-| oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts | cv-nextgen | 1.79.8 |
-| oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts | le-nextgen | 1.26.4 |
-| oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts | srm-ui | 1.16.2 |
+| oci://harness0.harness.io/oci/harness-helm-artifacts | cv-nextgen | 1.79.8 |
+| oci://harness0.harness.io/oci/harness-helm-artifacts | le-nextgen | 1.26.4 |
+| oci://harness0.harness.io/oci/harness-helm-artifacts | srm-ui | 1.16.2 |
 
 ## Values
 

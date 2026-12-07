@@ -1,15 +1,15 @@
 dependencies:
 - name: registry-api
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.123.4
 - name: registry-async-service
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.80.3
 - name: ipqs-service
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.15.2
 - name: registry-processor
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.95.3
-digest: sha256:93ae174ce307dc3fc1c556fc617115aeb0264506e2ad9314effe185a576d882e
+digest: sha256:f9f9234d9081181c5dda7e2ea25a5345e598a78d36f97f2009d8662dd872b534
 generated: "2026-11-26T14:29:58.398843747Z"

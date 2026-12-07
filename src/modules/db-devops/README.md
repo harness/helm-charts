@@ -8,7 +8,7 @@ A Helm chart for Harness DB devops
 
 | Repository | Name | Version |
 |------------|------|---------|
-| oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts | db-devops-service | 1.122.1 |
+| oci://harness0.harness.io/oci/harness-helm-artifacts | db-devops-service | 1.122.1 |
 
 ## Values
 

@@ -8,10 +8,10 @@ A Helm chart for Harness SSCA
 
 | Repository | Name | Version |
 |------------|------|---------|
-| oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts | component-analysis-service | 1.25.3 |
-| oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts | component-service | 1.27.3 |
-| oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts | ssca-manager | 1.77.3 |
-| oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts | ssca-ui | 0.62.0 |
+| oci://harness0.harness.io/oci/harness-helm-artifacts | component-analysis-service | 1.25.3 |
+| oci://harness0.harness.io/oci/harness-helm-artifacts | component-service | 1.27.3 |
+| oci://harness0.harness.io/oci/harness-helm-artifacts | ssca-manager | 1.77.3 |
+| oci://harness0.harness.io/oci/harness-helm-artifacts | ssca-ui | 0.62.0 |
 
 ## Values
 
