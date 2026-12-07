@@ -1,3 +1,4 @@
+{{- if (index .Values "pg-upgrade" "enabled") }}
 apiVersion: v1
 kind: ConfigMap
 metadata:
@@ -10,3 +11,4 @@ data:
   {{- $postUpgradeRegistry := .Values.global.imageRegistry | default (index .Values "pg-upgrade" "post-upgrade" "image" "registry") }}
   PG_NEW_IMAGE: "{{ $postUpgradeRegistry }}/{{ index .Values "pg-upgrade" "post-upgrade" "image" "repository" }}:{{ index .Values "pg-upgrade" "post-upgrade" "image" "tag" }}"
   UPGRADE_IMAGE: "{{ $upgradeRegistry }}/{{ index .Values "pg-upgrade" "upgrade" "image" "repository" }}:{{ index .Values "pg-upgrade" "upgrade" "image" "tag" }}"
+{{- end }}

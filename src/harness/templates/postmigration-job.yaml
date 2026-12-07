@@ -45,6 +45,9 @@ spec:
         image: {{ include "common.images.image" (dict "imageRoot" .Values.postmigrationCheck.image "global" .Values.global) }}
         imagePullPolicy: {{ .Values.postmigrationCheck.image.pullPolicy | default "IfNotPresent" }}
         env:
+        {{- include "harnesscommon.dbconnectionv2.postgresEnv" (dict "ctx" $ "localDBCtx" .Values.global.database.postgres "userVariableName" "PGUSER" "passwordVariableName" "PGPASSWORD") | indent 8 }}
+        - name: POSTGRES_URL
+          value: {{ include "harnesscommon.dbconnectionv2.postgresConnection" (dict "ctx" $ "localDBCtx" .Values.global.database.postgres "database" "postgres" "setUsernameEmpty" true "setPasswordEmpty" true) | quote }}
         - name: CURRENT_VERSION
           valueFrom:
             configMapKeyRef:
@@ -60,7 +63,7 @@ spec:
               key: MIGRATION_COMPLETE
               optional: true
         command:
-        - /bin/sh
+        - /bin/bash
         - -c
         - |
           set -e
@@ -170,6 +173,24 @@ spec:
                   echo "Current version: $CURRENT_VERSION_CLEAN, Migration status: ${MIGRATION_COMPLETE:-NOT_FOUND}"
                   exit 1
               fi
+          fi
+
+          # Validation: target >= 0.50.0 requires PostgreSQL 16
+          if ! compare_versions "$TARGET_VERSION_CLEAN" "0.50.0"; then
+              echo "Checking PostgreSQL server version for target $TARGET_VERSION_CLEAN"
+              if ! POSTGRES_VERSION=$(psql "$POSTGRES_URL" --no-psqlrc --tuples-only --no-align --command "SHOW server_version;"); then
+                  echo "ERROR: Unable to query PostgreSQL server version. Check connectivity and credentials."
+                  exit 1
+              fi
+
+              POSTGRES_MAJOR_VERSION=$(echo "$POSTGRES_VERSION" | cut -d. -f1)
+              if [ "$POSTGRES_MAJOR_VERSION" != "16" ]; then
+                  echo "ERROR: PostgreSQL 16 is required for target version $TARGET_VERSION_CLEAN."
+                  echo "Current PostgreSQL server version: $POSTGRES_VERSION"
+                  echo "Upgrade PostgreSQL to version 16 before upgrading Harness."
+                  exit 1
+              fi
+              echo "✓ PostgreSQL server version $POSTGRES_VERSION satisfies the PostgreSQL 16 requirement"
           fi
 
           echo "✓ Pre-upgrade validation passed"

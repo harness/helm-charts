@@ -747,8 +747,8 @@ postmigrationCheck:
   enabled: true
   image:
     registry: docker.io
-    repository: "busybox"
-    tag: "1.37.0"
+    repository: "harnesssecure/postgresql"
+    tag: "16.16-bookworm"
     pullPolicy: IfNotPresent
   resources:
     limits:
@@ -791,6 +791,7 @@ gitFileCacheCheck:
   tolerations: []
   affinity: {}
 pg-upgrade:
+  enabled: false
   upgrade:
     image:
       registry: docker.io
