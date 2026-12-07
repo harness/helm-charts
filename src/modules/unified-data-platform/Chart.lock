@@ -1,18 +1,18 @@
 dependencies:
 - name: config-service
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 0.1.195
 - name: schema-service
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 0.30.6
 - name: onboarding-service
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 0.14.244
 - name: query-service
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 0.90.5
 - name: dashboard-ui
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.118.3
-digest: sha256:b14c01b49303cfbf73aa4a10730af2c0d0c1b359f07d02934c6310c3672e93d3
+digest: sha256:3fd314244682906455459da2830835b01abe30f95791c41686ed2c2d217fd28f
 generated: "2026-11-26T14:29:57.201968379Z"

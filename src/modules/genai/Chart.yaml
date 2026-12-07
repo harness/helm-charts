@@ -2,16 +2,16 @@ apiVersion: v2
 appVersion: 1.0.0
 dependencies:
 - name: mcp-server-internal
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.203.0
 - name: mcp-server-external
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.183.0
 - name: acm
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.80.0
 - name: ai-agents
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.10.0
 description: A Helm chart for Harness GenAI
 name: genai

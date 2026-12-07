@@ -8,8 +8,8 @@ Helm chart for Harness IACM
 
 | Repository | Name | Version |
 |------------|------|---------|
-| oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts | iac-server | 1.524.11 |
-| oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts | iacm-manager | 1.221.3 |
+| oci://harness0.harness.io/oci/harness-helm-artifacts | iac-server | 1.524.11 |
+| oci://harness0.harness.io/oci/harness-helm-artifacts | iacm-manager | 1.221.3 |
 
 ## Values
 

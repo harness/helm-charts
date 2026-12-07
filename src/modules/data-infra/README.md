@@ -8,11 +8,11 @@ Helm chart for Harness Platform
 
 | Repository | Name | Version |
 |------------|------|---------|
-| oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts | kafka-connect-strimzi | 1.130.2 |
-| oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts | kafka-operator | 1.20.3 |
-| oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts | kafka-platform | 2.13.3 |
-| oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts | kafka-resources | 1.119.0 |
-| oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts | schema-registry | 1.13.17 |
+| oci://harness0.harness.io/oci/harness-helm-artifacts | kafka-connect-strimzi | 1.130.2 |
+| oci://harness0.harness.io/oci/harness-helm-artifacts | kafka-operator | 1.20.3 |
+| oci://harness0.harness.io/oci/harness-helm-artifacts | kafka-platform | 2.13.3 |
+| oci://harness0.harness.io/oci/harness-helm-artifacts | kafka-resources | 1.119.0 |
+| oci://harness0.harness.io/oci/harness-helm-artifacts | schema-registry | 1.13.17 |
 
 ## Values
 

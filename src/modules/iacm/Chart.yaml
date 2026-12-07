@@ -2,10 +2,10 @@ apiVersion: v2
 appVersion: 0.0.79001
 dependencies:
 - name: iac-server
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.524.11
 - name: iacm-manager
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.221.3
 description: Helm chart for Harness IACM
 name: iacm

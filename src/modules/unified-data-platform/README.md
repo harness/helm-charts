@@ -8,11 +8,11 @@ A Helm chart for Harness Unified Data Platform (UDP) services
 
 | Repository | Name | Version |
 |------------|------|---------|
-| oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts | config-service | 0.1.195 |
-| oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts | dashboard-ui | 1.118.3 |
-| oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts | onboarding-service | 0.14.244 |
-| oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts | query-service | 0.90.5 |
-| oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts | schema-service | 0.30.6 |
+| oci://harness0.harness.io/oci/harness-helm-artifacts | config-service | 0.1.195 |
+| oci://harness0.harness.io/oci/harness-helm-artifacts | dashboard-ui | 1.118.3 |
+| oci://harness0.harness.io/oci/harness-helm-artifacts | onboarding-service | 0.14.244 |
+| oci://harness0.harness.io/oci/harness-helm-artifacts | query-service | 0.90.5 |
+| oci://harness0.harness.io/oci/harness-helm-artifacts | schema-service | 0.30.6 |
 
 ## Values
 

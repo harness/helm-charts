@@ -8,7 +8,7 @@ Helm chart for Harness CD
 
 | Repository | Name | Version |
 |------------|------|---------|
-| oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts | gitops | 1.70.3 |
+| oci://harness0.harness.io/oci/harness-helm-artifacts | gitops | 1.70.3 |
 
 ## Values
 

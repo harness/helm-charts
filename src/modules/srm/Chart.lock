@@ -1,12 +1,12 @@
 dependencies:
 - name: cv-nextgen
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.79.8
 - name: le-nextgen
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.26.4
 - name: srm-ui
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.16.2
-digest: sha256:def2712b75edd596b78caed8074514ae82449fb887ddb85fd867367bd06117cc
+digest: sha256:a2e5b9568528861e2cb2a5745f91e278b5794307e44c30a5c07e70c33148bc8c
 generated: "2026-11-26T14:30:12.201140928Z"
