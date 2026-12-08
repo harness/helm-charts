@@ -222,7 +222,8 @@ modules:
       - nmap-job-runner
       - name: osv-job-runner
         variants: ["-fips"]
-      - owasp-dependency-check-job-runner
+      - name: owasp-dependency-check-job-runner
+        variants: ["-fips"]
       - prowler-job-runner
       - name: semgrep-job-runner
         variants: ["-fips"]
@@ -236,7 +237,8 @@ modules:
         variants: ["-fips"]
       - veracode-agent-job-runner
       - whitesource-agent-job-runner
-      - wiz-job-runner
+      - name: wiz-job-runner
+        variants: ["-fips"]
       - zap-job-runner
 
   ff:
