@@ -25,11 +25,11 @@ sto-core:
   migrationPostgres:
     image:
       repository: "harnesssecure/postgresql"
-      tag: "14.25-bookworm"
+      tag: "16.16-bookworm"
   postgres:
     image:
       repository: "harnesssecure/postgresql"
-      tag: "14.25-bookworm"
+      tag: "16.16-bookworm"
 ticket-service:
   secrets:
     smpSharedKubernetesSecrets:
@@ -41,4 +41,4 @@ ticket-service:
   postgres:
     image:
       repository: "harnesssecure/postgresql"
-      tag: "14.25-bookworm"
+      tag: "16.16-bookworm"

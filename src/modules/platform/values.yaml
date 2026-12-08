@@ -54,7 +54,7 @@ access-control:
   postgresql:
     image:
       repository: "harnesssecure/postgresql"
-      tag: "14.25-bookworm"
+      tag: "16.16-bookworm"
 audit-event-streaming:
   # JFR init container image
   jfr:
@@ -402,6 +402,29 @@ template-service:
     BUNDLED_GLOBAL_TEMPLATES_ENABLED: "true"
     DEPLOY_MODE: "KUBERNETES_ONPREM"
 bootstrap:
+  database:
+    postgresql:
+      image:
+        repository: "harnesssecure/postgresql"
+        tag: "16.16-bookworm"
+    postgresInitJob:
+      image:
+        repository: "harnesssecure/postgresql"
+        tag: "16.16-bookworm"
+    redis:
+      redis:
+        image:
+          repository: harnesssecure/redis
+          tag: 7.4.12
+      sentinel:
+        image:
+          repository: harnesssecure/redis
+          tag: 7.4.12
+      initContainers:
+        config_init:
+          image:
+            repository: harnesssecure/redis
+            tag: 7.4.12
   networking:
     nginx:
       controller:
