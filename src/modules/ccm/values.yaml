@@ -15,7 +15,7 @@ batch-processing:
   postgres:
     image:
       repository: "harnesssecure/postgresql"
-      tag: "14.25-bookworm"
+      tag: "16.16-bookworm"
 ce-nextgen:
   secrets:
     smpSharedKubernetesSecrets:
