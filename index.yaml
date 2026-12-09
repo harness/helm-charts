@@ -3,6 +3,29 @@ entries:
   ar:
   - apiVersion: v2
     appVersion: 0.1.0
+    created: "2026-12-09T12:14:09.783241389Z"
+    dependencies:
+    - name: registry-api
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.123.4
+    - name: registry-async-service
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.80.3
+    - name: ipqs-service
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.15.2
+    - name: registry-processor
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.95.3
+    description: A Helm chart for Harness Artifact Registry
+    digest: a0b0b1c41b06462c9fd421ae445308330e11f160ece28df92ba9b246540e9999
+    name: ar
+    type: application
+    urls:
+    - https://github.com/harness/helm-charts/releases/download/ar-0.49.3/ar-0.49.3.tgz
+    version: 0.49.3
+  - apiVersion: v2
+    appVersion: 0.1.0
     created: "2026-11-26T14:43:13.5794217Z"
     dependencies:
     - name: registry-api
@@ -71,6 +94,38 @@ entries:
     - https://github.com/harness/helm-charts/releases/download/ar-0.47.0/ar-0.47.0.tgz
     version: 0.47.0
   ccm:
+  - apiVersion: v2
+    appVersion: 1.546.0
+    created: "2026-12-09T12:14:10.097941853Z"
+    dependencies:
+    - name: event-service
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.25.1
+    - name: anomaly-detection
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.42.5
+    - name: cloud-info
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.27.0
+    - name: telescopes
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.19.0
+    - name: batch-processing
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.107.10
+    - name: ng-ce-ui
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.105.3
+    - name: ce-nextgen
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.109.13
+    description: A Helm chart for Harness Cloud Cost Management (CCM) module
+    digest: e3051e90a05ee40d12639c0bd82475ec092aaf4706876e3d8b91820643220622
+    name: ccm
+    type: application
+    urls:
+    - https://github.com/harness/helm-charts/releases/download/ccm-0.49.3/ccm-0.49.3.tgz
+    version: 0.49.3
   - apiVersion: v2
     appVersion: 1.546.0
     created: "2026-11-26T14:43:13.925864962Z"
@@ -2218,6 +2273,21 @@ entries:
   cd:
   - apiVersion: v2
     appVersion: 1.16.0
+    created: "2026-12-09T12:14:10.449347515Z"
+    dependencies:
+    - condition: global.cd.enabled
+      name: gitops
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.70.3
+    description: Helm chart for Harness CD
+    digest: 379a3089ee23e36e2a224e5201caca8e571d0e44bcf085768420d8768db0ab80
+    name: cd
+    type: application
+    urls:
+    - https://github.com/harness/helm-charts/releases/download/cd-0.49.3/cd-0.49.3.tgz
+    version: 0.49.3
+  - apiVersion: v2
+    appVersion: 1.16.0
     created: "2026-11-26T14:43:14.122449445Z"
     dependencies:
     - condition: global.cd.enabled
@@ -3124,6 +3194,47 @@ entries:
     - https://github.com/harness/helm-charts/releases/download/cet-0.9.0/cet-0.9.0.tgz
     version: 0.9.0
   chaos:
+  - apiVersion: v2
+    appVersion: 0.6.0
+    created: "2026-12-09T12:14:10.800326107Z"
+    dependencies:
+    - name: chaos-manager
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.107.3
+    - name: chaos-web
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.107.3
+    - name: chaos-k8s-ifs
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.107.1
+    - name: chaos-linux-ifs
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.107.3
+    - name: chaos-linux-ifc
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.107.1
+    - name: chaos-crd
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.82.0
+    - name: chaos-machine-ifs
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.107.1
+    - name: chaos-machine-ifc
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.107.0
+    - name: load-test-manager
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.30.3
+    - name: rt-agent
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.12.1
+    description: A Helm chart for harness chaos module
+    digest: df777254e3d43fe1fb5a505a907cb4a1d03f2e96f17bb5501f7c2c6d0a900cd4
+    name: chaos
+    type: application
+    urls:
+    - https://github.com/harness/helm-charts/releases/download/chaos-0.49.3/chaos-0.49.3.tgz
+    version: 0.49.3
   - apiVersion: v2
     appVersion: 0.6.0
     created: "2026-11-26T14:43:14.484501097Z"
@@ -4661,6 +4772,24 @@ entries:
   ci:
   - apiVersion: v2
     appVersion: 1.16.0
+    created: "2026-12-09T12:14:11.10538049Z"
+    dependencies:
+    - name: ci-manager
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.165.12
+    - condition: global.ti.enabled
+      name: ti-service
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.82.2
+    description: A Helm chart for Kubernetes
+    digest: a0198c76a108975a45bac4de1ace552e330204e65df007bdfe010c14b27184c2
+    name: ci
+    type: application
+    urls:
+    - https://github.com/harness/helm-charts/releases/download/ci-0.49.3/ci-0.49.3.tgz
+    version: 0.49.3
+  - apiVersion: v2
+    appVersion: 1.16.0
     created: "2026-11-26T14:43:14.714703123Z"
     dependencies:
     - name: ci-manager
@@ -5600,6 +5729,37 @@ entries:
   code:
   - apiVersion: v2
     appVersion: 1.25.0
+    created: "2026-12-09T12:14:11.361960344Z"
+    dependencies:
+    - condition: global.code.enabled
+      name: code-api
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.110.2
+    - condition: global.code.enabled
+      name: code-gitrpc
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.110.0
+    - condition: global.code.enabled
+      name: code-githa
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.110.0
+    - condition: global.code.enabled
+      name: code-search
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.110.0
+    - condition: global.code.enabled
+      name: code-ui
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.96.2
+    description: A Helm chart for Harness CODE
+    digest: 7598269a92cf8cfcdad1bfc9b25727cfb7d75cde30bf784ee71f4d20ccda809f
+    name: code
+    type: application
+    urls:
+    - https://github.com/harness/helm-charts/releases/download/code-0.49.3/code-0.49.3.tgz
+    version: 0.49.3
+  - apiVersion: v2
+    appVersion: 1.25.0
     created: "2026-11-26T14:43:15.003487208Z"
     dependencies:
     - condition: global.code.enabled
@@ -6350,6 +6510,37 @@ entries:
   data-infra:
   - apiVersion: v2
     appVersion: 0.0.1
+    created: "2026-12-09T12:14:11.659560088Z"
+    dependencies:
+    - condition: global.kafka.enabled
+      name: kafka-operator
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.20.3
+    - condition: global.kafka.enabled
+      name: kafka-platform
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 2.13.3
+    - condition: global.kafka.enabled
+      name: kafka-resources
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.119.0
+    - condition: global.kafka.enabled
+      name: schema-registry
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.13.17
+    - condition: global.kafka.enabled
+      name: kafka-connect-strimzi
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.130.2
+    description: Helm chart for Harness Platform
+    digest: 95e576c44cdac4a130a04ba34c27a6d59a463757df3477343ae254fadf5d0a2e
+    name: data-infra
+    type: application
+    urls:
+    - https://github.com/harness/helm-charts/releases/download/data-infra-0.49.3/data-infra-0.49.3.tgz
+    version: 0.49.3
+  - apiVersion: v2
+    appVersion: 0.0.1
     created: "2026-11-26T14:43:15.304213572Z"
     dependencies:
     - condition: global.kafka.enabled
@@ -6536,6 +6727,21 @@ entries:
     - https://github.com/harness/helm-charts/releases/download/data-platform-0.44.0/data-platform-0.44.0.tgz
     version: 0.44.0
   db-devops:
+  - apiVersion: v2
+    appVersion: 1.0.0
+    created: "2026-12-09T12:14:11.876586923Z"
+    dependencies:
+    - condition: global.dbops.enabled
+      name: db-devops-service
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.122.1
+    description: A Helm chart for Harness DB devops
+    digest: 4a11617a2fccb18d630ab688befed4a8d0eb42b2b18a9f30445025fb1af65a84
+    name: db-devops
+    type: application
+    urls:
+    - https://github.com/harness/helm-charts/releases/download/db-devops-0.49.3/db-devops-0.49.3.tgz
+    version: 0.49.3
   - apiVersion: v2
     appVersion: 1.0.0
     created: "2026-11-26T14:43:15.50439091Z"
@@ -7032,6 +7238,23 @@ entries:
     - https://github.com/harness/helm-charts/releases/download/db-devops-0.19.0/db-devops-0.19.0.tgz
     version: 0.19.0
   ff:
+  - apiVersion: v2
+    appVersion: 0.0.1
+    created: "2026-12-09T12:14:12.232371375Z"
+    dependencies:
+    - name: ff-service
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.1248.0
+    - name: ff-pushpin-service
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.1150.0
+    description: A Helm chart for harness Feature Flags module
+    digest: 8ed17ffa3bbd676840f2dba05a98e17f6f452468f1706aea4f71f1314347d7af
+    name: ff
+    type: application
+    urls:
+    - https://github.com/harness/helm-charts/releases/download/ff-0.49.3/ff-0.49.3.tgz
+    version: 0.49.3
   - apiVersion: v2
     appVersion: 0.0.1
     created: "2026-11-26T14:43:15.804886841Z"
@@ -7713,6 +7936,29 @@ entries:
     - https://github.com/harness/helm-charts/releases/download/ff-0.9.0/ff-0.9.0.tgz
     version: 0.9.0
   genai:
+  - apiVersion: v2
+    appVersion: 1.0.0
+    created: "2026-12-09T12:14:12.470893619Z"
+    dependencies:
+    - name: mcp-server-internal
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.203.0
+    - name: mcp-server-external
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.183.0
+    - name: acm
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.80.0
+    - name: ai-agents
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.10.0
+    description: A Helm chart for Harness GenAI
+    digest: 3f0ab5c2d5eccdc4e54a9f10231984c4f9393250508af500e47f3924bae2a641
+    name: genai
+    type: application
+    urls:
+    - https://github.com/harness/helm-charts/releases/download/genai-0.49.3/genai-0.49.3.tgz
+    version: 0.49.3
   - apiVersion: v2
     appVersion: 1.0.0
     created: "2026-11-26T14:43:16.141710225Z"
@@ -24024,6 +24270,23 @@ entries:
   iacm:
   - apiVersion: v2
     appVersion: 0.0.79001
+    created: "2026-12-09T12:14:12.774183093Z"
+    dependencies:
+    - name: iac-server
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.524.11
+    - name: iacm-manager
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.221.3
+    description: Helm chart for Harness IACM
+    digest: 3b918a81e190019cf1a84f329ae8966062b7336283362360afaa4244288d6228
+    name: iacm
+    type: application
+    urls:
+    - https://github.com/harness/helm-charts/releases/download/iacm-0.49.3/iacm-0.49.3.tgz
+    version: 0.49.3
+  - apiVersion: v2
+    appVersion: 0.0.79001
     created: "2026-11-26T14:43:16.391667859Z"
     dependencies:
     - name: iac-server
@@ -24764,6 +25027,115 @@ entries:
     - https://github.com/harness/helm-charts/releases/download/infra-0.3.0/infra-0.3.0.tgz
     version: 0.3.0
   platform:
+  - apiVersion: v2
+    appVersion: 1.16.1
+    created: "2026-12-09T12:14:13.430751228Z"
+    dependencies:
+    - condition: global.ng.enabled
+      name: access-control
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.355.0
+    - name: bootstrap
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.87.0
+    - condition: platform.envoy-gateway.enabled
+      name: envoy-gateway
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.17.0
+    - condition: global.cdc.enabled
+      name: change-data-capture
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.70.0
+    - name: delegate-proxy
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.12.0
+    - name: gateway
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.79.0
+    - name: harness-manager
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.174.7
+    - condition: global.ng.enabled
+      name: log-service
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.59.0
+    - condition: global.ng.enabled
+      name: next-gen-ui
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.162.8
+    - name: platform-ui
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.864.6
+    - name: ng-auth-ui
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.39.0
+    - condition: global.ng.enabled
+      name: ng-dashboard-aggregator
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.142.0
+    - condition: global.ng.enabled
+      name: ng-manager
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.175.9
+    - condition: global.ng.enabled
+      name: pipeline-service
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.213.5
+    - condition: global.ng.enabled
+      name: platform-service
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.157.0
+    - condition: global.ng.enabled
+      name: policy-mgmt
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.77.2
+    - condition: global.ng.enabled
+      name: scm-service
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.72.0
+    - condition: global.ng.enabled
+      name: template-service
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.175.3
+    - condition: global.cg.enabled
+      name: ui
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.36.3
+    - condition: global.ngcustomdashboard.enabled
+      name: ng-custom-dashboards
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.135.0
+    - condition: global.ngcustomdashboard.enabled
+      name: looker
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.28.7
+    - condition: global.servicediscoverymanager.enabled
+      name: service-discovery-manager
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 0.88.2
+    - condition: global.ng.enabled
+      name: audit-event-streaming
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.121.0
+    - condition: global.ng.enabled
+      name: queue-service
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.18.0
+    - condition: global.dbopsHelmMigration.enabled
+      name: harness-db-migrator
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 2.108.0
+    - condition: global.ng.enabled
+      name: resource-hierarchy-service
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.63.0
+    description: Helm chart for Harness Platform
+    digest: e5bfc387cfcfa690e90cc06d163d7d9307543a65c868efa2391394e7641dea62
+    name: platform
+    type: application
+    urls:
+    - https://github.com/harness/helm-charts/releases/download/platform-0.49.3/platform-0.49.3.tgz
+    version: 0.49.3
   - apiVersion: v2
     appVersion: 1.16.1
     created: "2026-11-26T14:43:17.315984993Z"
@@ -37386,6 +37758,29 @@ entries:
   srm:
   - apiVersion: v2
     appVersion: 1.16.0
+    created: "2026-12-09T12:14:13.685537842Z"
+    dependencies:
+    - condition: global.ng.enabled
+      name: cv-nextgen
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.79.9
+    - condition: global.ng.enabled
+      name: le-nextgen
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.26.4
+    - condition: global.ng.enabled
+      name: srm-ui
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.16.2
+    description: Helm chart for Harness SRM
+    digest: a7ab67c1b948c0bbcf5c833e3963fdd2200a63c5e3ffdbc76d03aabf558a7dea
+    name: srm
+    type: application
+    urls:
+    - https://github.com/harness/helm-charts/releases/download/srm-0.49.3/srm-0.49.3.tgz
+    version: 0.49.3
+  - apiVersion: v2
+    appVersion: 1.16.0
     created: "2026-11-26T14:43:17.562361905Z"
     dependencies:
     - condition: global.ng.enabled
@@ -38604,6 +38999,33 @@ entries:
   ssca:
   - apiVersion: v2
     appVersion: 1.16.0
+    created: "2026-12-09T12:14:13.960846006Z"
+    dependencies:
+    - condition: global.ssca.enabled
+      name: ssca-manager
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.77.5
+    - condition: global.ssca.enabled
+      name: ssca-ui
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 0.62.0
+    - condition: global.ssca.enabled
+      name: component-service
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.27.5
+    - condition: global.ssca.enabled
+      name: component-analysis-service
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.25.5
+    description: A Helm chart for Harness SSCA
+    digest: 32da577ab08d649dfd5089fb0ebcea5d44eca1b64db90d6c4f8dbbf6cb63bdbc
+    name: ssca
+    type: application
+    urls:
+    - https://github.com/harness/helm-charts/releases/download/ssca-0.49.3/ssca-0.49.3.tgz
+    version: 0.49.3
+  - apiVersion: v2
+    appVersion: 1.16.0
     created: "2026-11-26T14:43:17.846666982Z"
     dependencies:
     - condition: global.ssca.enabled
@@ -39500,6 +39922,23 @@ entries:
   sto:
   - apiVersion: v2
     appVersion: 0.0.79001
+    created: "2026-12-09T12:14:14.297748358Z"
+    dependencies:
+    - name: sto-core
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.219.0
+    - name: ticket-service
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.17.0
+    description: Helm chart for Harness STO
+    digest: 9c7cedc175c77c34b02871897709a960a02bc373ab44cafc1c111e680d42f80b
+    name: sto
+    type: application
+    urls:
+    - https://github.com/harness/helm-charts/releases/download/sto-0.49.3/sto-0.49.3.tgz
+    version: 0.49.3
+  - apiVersion: v2
+    appVersion: 0.0.79001
     created: "2026-11-26T14:43:18.095689165Z"
     dependencies:
     - name: sto-core
@@ -40300,6 +40739,37 @@ entries:
   unified-data-platform:
   - apiVersion: v2
     appVersion: 0.1.0
+    created: "2026-12-09T12:14:14.652316501Z"
+    dependencies:
+    - condition: global.unified-data-platform.enabled
+      name: config-service
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 0.1.195
+    - condition: global.unified-data-platform.enabled
+      name: schema-service
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 0.30.6
+    - condition: global.unified-data-platform.enabled
+      name: onboarding-service
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 0.14.244
+    - condition: global.unified-data-platform.enabled
+      name: query-service
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 0.90.5
+    - condition: global.unified-data-platform.enabled
+      name: dashboard-ui
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.118.3
+    description: A Helm chart for Harness Unified Data Platform (UDP) services
+    digest: 2a104d9aaa22331c1ea7b3b299b3a3caa6d6003d69b9b47d412b69a94b72ceef
+    name: unified-data-platform
+    type: application
+    urls:
+    - https://github.com/harness/helm-charts/releases/download/unified-data-platform-0.49.3/unified-data-platform-0.49.3.tgz
+    version: 0.49.3
+  - apiVersion: v2
+    appVersion: 0.1.0
     created: "2026-11-26T14:43:18.427678159Z"
     dependencies:
     - condition: global.unified-data-platform.enabled
@@ -40608,4 +41078,4 @@ entries:
     urls:
     - https://github.com/harness/helm-charts/releases/download/unified-data-platform-0.47.0/unified-data-platform-0.47.0.tgz
     version: 0.47.0
-generated: "2026-11-26T14:54:59.256730863Z"
+generated: "2026-12-09T12:14:14.65541022Z"
