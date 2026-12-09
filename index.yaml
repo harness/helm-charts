@@ -8002,6 +8002,84 @@ entries:
   harness:
   - apiVersion: v2
     appVersion: 1.0.80917
+    created: "2026-12-09T12:25:51.97031207Z"
+    dependencies:
+    - name: harness-common
+      repository: https://harness.github.io/helm-common
+      version: 1.x.x
+    - condition: global.ccm.enabled
+      name: ccm
+      repository: https://harness.github.io/helm-charts
+      version: 0.49.3
+    - condition: global.cd.enabled
+      name: cd
+      repository: https://harness.github.io/helm-charts
+      version: 0.49.3
+    - condition: global.chaos.enabled
+      name: chaos
+      repository: https://harness.github.io/helm-charts
+      version: 0.49.3
+    - condition: global.ci.enabled
+      name: ci
+      repository: https://harness.github.io/helm-charts
+      version: 0.49.3
+    - condition: global.ff.enabled
+      name: ff
+      repository: https://harness.github.io/helm-charts
+      version: 0.49.3
+    - name: platform
+      repository: https://harness.github.io/helm-charts
+      version: 0.49.3
+    - condition: global.cd.enabled
+      name: srm
+      repository: https://harness.github.io/helm-charts
+      version: 0.49.3
+    - condition: global.sto.enabled
+      name: sto
+      repository: https://harness.github.io/helm-charts
+      version: 0.49.3
+    - condition: global.ssca.enabled
+      name: ssca
+      repository: https://harness.github.io/helm-charts
+      version: 0.49.3
+    - condition: global.dbops.enabled
+      name: db-devops
+      repository: https://harness.github.io/helm-charts
+      version: 0.49.3
+    - condition: global.code.enabled
+      name: code
+      repository: https://harness.github.io/helm-charts
+      version: 0.49.3
+    - condition: global.iacm.enabled
+      name: iacm
+      repository: https://harness.github.io/helm-charts
+      version: 0.49.3
+    - condition: global.data-infra.enabled
+      name: data-infra
+      repository: https://harness.github.io/helm-charts
+      version: 0.49.3
+    - condition: global.ar.enabled
+      name: ar
+      repository: https://harness.github.io/helm-charts
+      version: 0.49.3
+    - condition: global.unified-data-platform.enabled
+      name: unified-data-platform
+      repository: https://harness.github.io/helm-charts
+      version: 0.49.3
+    - condition: global.genai.enabled
+      name: genai
+      repository: https://harness.github.io/helm-charts
+      version: 0.49.3
+    description: Helm Chart for deploying Harness.
+    digest: 21055dfb0a2f2a809233e31e5b07393a89354a4d276161d72635ce002ebac746
+    kubeVersion: '>=1.27.0-0'
+    name: harness
+    type: application
+    urls:
+    - https://github.com/harness/helm-charts/releases/download/harness-0.49.3/harness-0.49.3.tgz
+    version: 0.49.3
+  - apiVersion: v2
+    appVersion: 1.0.80917
     created: "2026-11-26T14:54:59.254015365Z"
     dependencies:
     - name: harness-common
@@ -41078,4 +41156,4 @@ entries:
     urls:
     - https://github.com/harness/helm-charts/releases/download/unified-data-platform-0.47.0/unified-data-platform-0.47.0.tgz
     version: 0.47.0
-generated: "2026-12-09T12:14:14.65541022Z"
+generated: "2026-12-09T12:25:51.973699398Z"
