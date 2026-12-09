@@ -1,15 +1,15 @@
 dependencies:
 - name: mcp-server-internal
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.203.0
 - name: mcp-server-external
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.183.0
 - name: acm
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.80.0
 - name: ai-agents
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.10.0
-digest: sha256:0b8ba309e18f85f93b3653331b925e8d8d3adf9823e60638a49ebb8041a4e30c
-generated: "2026-11-26T14:29:56.169428225Z"
+digest: sha256:66ff5a7bb61011adc40e08d5955cb32ebc7b0787c30ffe10c3f7cf9e6a230b7a
+generated: "2026-12-09T12:02:13.713698225Z"

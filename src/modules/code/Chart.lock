@@ -1,18 +1,18 @@
 dependencies:
 - name: code-api
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.110.2
 - name: code-gitrpc
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.110.0
 - name: code-githa
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.110.0
 - name: code-search
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.110.0
 - name: code-ui
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.96.2
-digest: sha256:bb1434b431709b0adc84e3a42efab12132ca846ad5d3e1e2e43f1ba3dc2575be
-generated: "2026-11-26T14:29:59.222267974Z"
+digest: sha256:0f9b2ea8f8999e76ea705958eda7138b55b0e6cde1226792c7d16406b667a069
+generated: "2026-12-09T12:02:11.68705396Z"

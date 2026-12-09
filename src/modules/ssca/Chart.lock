@@ -1,15 +1,15 @@
 dependencies:
 - name: ssca-manager
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
-  version: 1.77.3
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+  version: 1.77.5
 - name: ssca-ui
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 0.62.0
 - name: component-service
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
-  version: 1.27.3
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+  version: 1.27.5
 - name: component-analysis-service
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
-  version: 1.25.3
-digest: sha256:bea64b22caad2584c2d1e725ce27cb83c9ec266a2e61b96eb149e27dba621dc7
-generated: "2026-11-26T14:30:06.066966686Z"
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+  version: 1.25.5
+digest: sha256:be5942487d4ca651f71238385d09fde8c6f4150712480661be5ae4a77dec0054
+generated: "2026-12-09T12:02:18.003047499Z"
