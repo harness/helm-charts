@@ -3,10 +3,10 @@ appVersion: 0.0.79001
 dependencies:
 - name: iac-server
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.524.11
+  version: 1.549.0
 - name: iacm-manager
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.221.3
+  version: 1.237.0
 description: Helm chart for Harness IACM
 name: iacm
 type: application
