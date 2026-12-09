@@ -6,13 +6,13 @@ dependencies:
   version: 1.27.3
 - name: anomaly-detection
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.41.2
+  version: 1.42.5
 - name: cloud-info
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.24.0
+  version: 1.27.0
 - name: telescopes
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.16.0
+  version: 1.19.0
 - name: batch-processing
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.108.7
