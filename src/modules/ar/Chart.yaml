@@ -3,16 +3,16 @@ appVersion: 0.1.0
 dependencies:
 - name: registry-api
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.123.4
+  version: 1.126.2
 - name: registry-async-service
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.80.3
+  version: 1.83.0
 - name: ipqs-service
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.15.2
 - name: registry-processor
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.95.3
+  version: 1.98.0
 description: A Helm chart for Harness Artifact Registry
 name: ar
 type: application

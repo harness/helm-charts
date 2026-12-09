@@ -3,34 +3,34 @@ appVersion: 0.6.0
 dependencies:
 - name: chaos-manager
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.107.3
+  version: 1.109.3
 - name: chaos-web
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.107.3
+  version: 1.109.1
 - name: chaos-k8s-ifs
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.107.1
+  version: 1.109.1
 - name: chaos-linux-ifs
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.107.3
+  version: 1.109.0
 - name: chaos-linux-ifc
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.107.1
+  version: 1.109.1
 - name: chaos-crd
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.82.0
 - name: chaos-machine-ifs
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.107.1
+  version: 1.109.0
 - name: chaos-machine-ifc
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.107.0
+  version: 1.109.0
 - name: load-test-manager
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.30.3
+  version: 1.32.1
 - name: rt-agent
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.12.1
+  version: 1.14.0
 description: A Helm chart for harness chaos module
 name: chaos
 type: application

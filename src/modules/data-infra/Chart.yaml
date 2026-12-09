@@ -4,23 +4,23 @@ dependencies:
 - condition: global.kafka.enabled
   name: kafka-operator
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.20.3
+  version: 1.20.1
 - condition: global.kafka.enabled
   name: kafka-platform
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 2.13.3
+  version: 2.13.2
 - condition: global.kafka.enabled
   name: kafka-resources
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.119.0
+  version: 1.127.0
 - condition: global.kafka.enabled
   name: schema-registry
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.13.17
+  version: 1.13.18
 - condition: global.kafka.enabled
   name: kafka-connect-strimzi
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.130.2
+  version: 1.132.0
 description: Helm chart for Harness Platform
 name: data-infra
 type: application
