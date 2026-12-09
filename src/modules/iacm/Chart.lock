@@ -1,9 +1,9 @@
 dependencies:
 - name: iac-server
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.524.11
 - name: iacm-manager
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.221.3
-digest: sha256:58c454950282705df08c85943f2313d05df4dd7e03a014eafe42ffa6ecd57f52
-generated: "2026-11-26T14:30:08.984393524Z"
+digest: sha256:81488e5157b0c4cf4086422d5634aebdf8598fd414932aa6643e98e9fa2c339d
+generated: "2026-12-09T12:02:17.326459714Z"
