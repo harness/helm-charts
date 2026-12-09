@@ -18,7 +18,7 @@ dependencies:
   version: 1.70.0
 - name: delegate-proxy
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.10.0
+  version: 1.12.0
 - condition: platform.fme-proxy.enabled
   name: fme-proxy
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
