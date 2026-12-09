@@ -3,25 +3,25 @@ appVersion: 1.25.0
 dependencies:
 - condition: global.code.enabled
   name: code-api
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.110.2
 - condition: global.code.enabled
   name: code-gitrpc
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.110.0
 - condition: global.code.enabled
   name: code-githa
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.110.0
 - condition: global.code.enabled
   name: code-search
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.110.0
 - condition: global.code.enabled
   name: code-ui
-  repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.96.2
 description: A Helm chart for Harness CODE
 name: code
 type: application
-version: 0.49.0
+version: 0.49.3
