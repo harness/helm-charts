@@ -51,7 +51,7 @@ docker.io/harnesssecure/upgrader:1.12.0
 docker.io/harnesssecure/upgrader:1.12.0-fips
 
 ## Harness Operator
-docker.io/harnesssecure/tiw-airgap:0.49.0
+docker.io/harnesssecure/tiw-airgap:0.49.3
 docker.io/harnesssecure/platform-installer-min:1.0.12
 
 ### Dashboard
@@ -61,7 +61,7 @@ docker.io/harnesssecure/statsd-exporter:5.0-prometheus-busybox-2
 
 ## Continuous Deployment
 docker.io/harnesssecure/gitops-service-signed:1.70.3
-docker.io/harnesssecure/cv-nextgen-signed:1.79.8
+docker.io/harnesssecure/cv-nextgen-signed:1.79.9
 docker.io/harnesssecure/le-nextgen-signed:1.26.4
 docker.io/harnesssecure/srm-ui-signed:1.16.2
 
@@ -152,6 +152,7 @@ harnesssecure/nmap-job-runner:latest
 harnesssecure/osv-job-runner:latest
 harnesssecure/osv-job-runner:latest-fips
 harnesssecure/owasp-dependency-check-job-runner:latest
+harnesssecure/owasp-dependency-check-job-runner:latest-fips
 harnesssecure/prowler-job-runner:latest
 harnesssecure/semgrep-job-runner:latest
 harnesssecure/semgrep-job-runner:latest-fips
@@ -166,6 +167,7 @@ harnesssecure/twistlock-job-runner:latest-fips
 harnesssecure/veracode-agent-job-runner:latest
 harnesssecure/whitesource-agent-job-runner:latest
 harnesssecure/wiz-job-runner:latest
+harnesssecure/wiz-job-runner:latest-fips
 harnesssecure/zap-job-runner:latest
 
 ## Feature Flags
@@ -208,10 +210,10 @@ docker.io/harnesssecure/chaos-event-watcher:1.107.0
 docker.io/harnesssecure/load-test-runner:1.30.0
 
 ## Supply Chain Security
-docker.io/harnesssecure/ssca-manager-signed:1.77.3
+docker.io/harnesssecure/ssca-manager-signed:1.77.5
 docker.io/harnesssecure/ssca-ui-signed:0.62.0
-docker.io/harnesssecure/component-service-signed:1.27.3
-docker.io/harnesssecure/component-analysis-service-signed:1.25.3
+docker.io/harnesssecure/component-service-signed:1.27.5
+docker.io/harnesssecure/component-analysis-service-signed:1.25.5
 
 ### SCS Plugins
 harnesssecure/ssca-plugin:0.69.1

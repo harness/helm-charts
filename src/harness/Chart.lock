@@ -4,51 +4,51 @@ dependencies:
   version: 1.10.4
 - name: ccm
   repository: https://harness.github.io/helm-charts
-  version: 0.49.0
+  version: 0.49.3
 - name: cd
   repository: https://harness.github.io/helm-charts
-  version: 0.49.0
+  version: 0.49.3
 - name: chaos
   repository: https://harness.github.io/helm-charts
-  version: 0.49.0
+  version: 0.49.3
 - name: ci
   repository: https://harness.github.io/helm-charts
-  version: 0.49.0
+  version: 0.49.3
 - name: ff
   repository: https://harness.github.io/helm-charts
-  version: 0.49.0
+  version: 0.49.3
 - name: platform
   repository: https://harness.github.io/helm-charts
-  version: 0.49.0
+  version: 0.49.3
 - name: srm
   repository: https://harness.github.io/helm-charts
-  version: 0.49.0
+  version: 0.49.3
 - name: sto
   repository: https://harness.github.io/helm-charts
-  version: 0.49.0
+  version: 0.49.3
 - name: ssca
   repository: https://harness.github.io/helm-charts
-  version: 0.49.0
+  version: 0.49.3
 - name: db-devops
   repository: https://harness.github.io/helm-charts
-  version: 0.49.0
+  version: 0.49.3
 - name: code
   repository: https://harness.github.io/helm-charts
-  version: 0.49.0
+  version: 0.49.3
 - name: iacm
   repository: https://harness.github.io/helm-charts
-  version: 0.49.0
+  version: 0.49.3
 - name: data-infra
   repository: https://harness.github.io/helm-charts
-  version: 0.49.0
+  version: 0.49.3
 - name: ar
   repository: https://harness.github.io/helm-charts
-  version: 0.49.0
+  version: 0.49.3
 - name: unified-data-platform
   repository: https://harness.github.io/helm-charts
-  version: 0.49.0
+  version: 0.49.3
 - name: genai
   repository: https://harness.github.io/helm-charts
-  version: 0.49.0
-digest: sha256:e61fedfc1db4158af43b87f9089aae4f5c86fc474ea0c6d9a16540f793ea822f
-generated: "2026-11-26T14:47:57.877396923Z"
+  version: 0.49.3
+digest: sha256:d035a3f07146dfaf6255a03c3687888560b42d5e7e02483b244b1527bcb97971
+generated: "2026-12-09T12:18:42.352837488Z"
