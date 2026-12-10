@@ -57,12 +57,15 @@ global:
     enabled: false
     # -- Enable to install Harness Data Platform
   data-infra:
-    enabled: false
+    enabled: true
     # -- Enable to install kafka
   kafka:
-    enabled: false
+    enabled: true
     bootstrapServers: "kafka-platform-kafka-bootstrap:9093"
     schemaRegistryUrl: "http://schema-registry-service:8081"
+  # -- Operator based ClickHouse (operator and one ClickHouse cluster), deployed through data-infra.
+  clickhouse-service:
+    enabled: true
   # -- Enable to install Artifact Repository (AR)
   ar:
     enabled: false
@@ -631,6 +634,16 @@ platform:
     affinity: {}
     nodeSelector: {}
     tolerations: []
+    # Needs global.kafka.enabled and global.clickhouse-service.enabled (service clickhouse-smp-lb).
+    kafka:
+      enabled: true
+    clickhouse:
+      enabled: true
+      addrs: "clickhouse-smp-lb:9000"
+      tls: false
+      database: "log_service"
+      writeToKafka: true
+      retentionWorkerEnabled: true
   looker:
     affinity: {}
     nodeSelector: {}
