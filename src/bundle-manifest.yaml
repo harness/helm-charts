@@ -355,6 +355,7 @@ modules:
     images:
       - iac-server-signed
       - iacm-manager-signed
+      - iac-cloud-pricing-api-signed
 
   iacm-plugins:
     description: "IACM Plugins"

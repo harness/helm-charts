@@ -322,6 +322,10 @@ iac-server:
   image:
     registry: docker.io
     repository: harnesssecure/iac-server-signed
+iac-cloud-pricing-api:
+  image:
+    registry: docker.io
+    repository: harnesssecure/iac-cloud-pricing-api-signed
 iacm-manager:
   image:
     registry: docker.io

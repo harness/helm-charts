@@ -470,6 +470,16 @@ iacm:
       requests:
         cpu: 128m
         memory: 256Mi
+  iac-cloud-pricing-api:
+    autoscaling:
+      enabled: false
+    replicaCount: 1
+    resources:
+      limits:
+        memory: 256Mi
+      requests:
+        cpu: 128m
+        memory: 256Mi
 data-infra:
   kafka-platform:
     nodePools:
