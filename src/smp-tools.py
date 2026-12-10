@@ -44,7 +44,7 @@ AUTO_ENABLE_BLOCKLIST = {
     "srm.le-nextgen.keda.enabled",
     "platform.bootstrap.networking.defaultbackend.create",
     "platform.bootstrap.networking.nginx.create",
-    "pg-upgrader.enabled",
+    "pg-upgrade.enabled",
 }
 
 FLAG_KEYS = {"enabled", "create"}
