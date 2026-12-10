@@ -47,7 +47,6 @@ modules:
       - mongodb-exporter
       - vault-secret-loader
       - ui-signed
-      - pg-upgrader
       - clickhouse
       - split-proxy
       - fme-proxy-snapshot
