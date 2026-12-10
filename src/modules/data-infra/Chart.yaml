@@ -24,11 +24,11 @@ dependencies:
 - condition: global.clickhouse-service.enabled
   name: clickhouse-operator
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.7.0
+  version: 1.8.0-fix-ch-chart-d05cde
 - condition: global.clickhouse-service.enabled
   name: clickhouse-query-cluster
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.13.0
+  version: 1.14.0-fix-ch-chart-d05cde
 description: Helm chart for Harness Platform
 name: data-infra
 type: application
