@@ -12,15 +12,23 @@ dependencies:
 - condition: global.kafka.enabled
   name: kafka-resources
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.119.0
+  version: 1.127.0
 - condition: global.kafka.enabled
   name: schema-registry
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.13.17
+  version: 1.13.18
 - condition: global.kafka.enabled
   name: kafka-connect-strimzi
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.130.2
+  version: 1.132.0
+- condition: global.clickhouse-service.enabled
+  name: clickhouse-operator
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+  version: 1.7.0
+- condition: global.clickhouse-service.enabled
+  name: clickhouse-query-cluster
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+  version: 1.13.0
 description: Helm chart for Harness Platform
 name: data-infra
 type: application

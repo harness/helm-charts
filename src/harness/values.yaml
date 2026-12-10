@@ -57,12 +57,15 @@ global:
     enabled: false
     # -- Enable to install Harness Data Platform
   data-infra:
-    enabled: false
+    enabled: true
     # -- Enable to install kafka
   kafka:
-    enabled: false
+    enabled: true
     bootstrapServers: "kafka-platform-kafka-bootstrap:9093"
     schemaRegistryUrl: "http://schema-registry-service:8081"
+  # -- Operator based ClickHouse (operator and one ClickHouse cluster), deployed through data-infra.
+  clickhouse-service:
+    enabled: true
   # -- Enable to install Artifact Repository (AR)
   ar:
     enabled: false
@@ -602,7 +605,7 @@ platform:
         image:
           registry: docker.io
           repository: harnesssecure/fme-proxy-snapshot
-          tag: "20261120-f2112499c86d"
+          tag: "20261209-dbb015b23298"
   gateway:
     affinity: {}
     nodeSelector: {}
@@ -624,13 +627,23 @@ platform:
       image:
         registry: docker.io
         repository: harnesssecure/delegate
-        tag: 26.10.90323
+        tag: 26.11.90506
         digest: ""
   # -- log-service (taints, tolerations, and so on)
   log-service:
     affinity: {}
     nodeSelector: {}
     tolerations: []
+    # Needs global.kafka.enabled and global.clickhouse-service.enabled (service clickhouse-smp-lb).
+    kafka:
+      enabled: true
+    clickhouse:
+      enabled: true
+      addrs: "clickhouse-smp-lb:9000"
+      tls: false
+      database: "log_service"
+      writeToKafka: true
+      retentionWorkerEnabled: true
   looker:
     affinity: {}
     nodeSelector: {}
