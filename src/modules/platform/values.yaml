@@ -207,6 +207,7 @@ ng-manager:
           CHAOS_SERVICE_SECRET: jwtNextGenManagerSecret
           DBOPS_SERVICE_SECRET: jwtNextGenManagerSecret
           DIRECTORY_SERVICE_SECRET: jwtDirectoryServiceSecret
+          FME_SERVER_PROXY_KEY: fmeServerProxyKey
           GITOPS_SERVICE_SECRET: jwtIdentityServiceSecret
           HARNESS_ARTIFACT_REGISTRY_WEBHOOK_SECRET: artifactRegistryWebhookSecret
           HARNESS_CODE_SERVICE_SECRET: jwtNextGenManagerSecret
@@ -349,6 +350,7 @@ resource-hierarchy-service:
       - secretName: harness-shared-secrets
         keys:
           ACCESS_CONTROL_SERVICE_SECRET: jwtNextGenManagerSecret
+          FME_SERVER_PROXY_KEY: fmeServerProxyKey
           JWT_AUTH_SECRET: jwtAuthSecret
           JWT_IDENTITY_SERVICE_SECRET: jwtIdentityServiceSecret
           MANAGER_SERVICE_SECRET: jwtNextGenManagerSecret
@@ -441,6 +443,17 @@ next-gen-ui:
     DEFAULT_HARNESS_AI_CONTAINER_IMAGE: "harnesssecure/harness-ai-agent:latest"
     # hides the Marketplace tab on the Worker Agents page on SMP; next-gen-ui chart default is "true"
     MARKETPLACE_AGENTS_ENABLED: "false"
+    # Browser-facing FME proxy origin: root-relative so it works on whatever host serves the UI (the fme-proxy ingress
+    # serves {pathPrefix}/fme-proxy/api). Server-side services (ng-manager, resource-hierarchy-service) keep the
+    # in-cluster proxy-sdk-svc default instead.
+    FME_PROXY_URL: '{{ .Values.global.ingress.pathPrefix }}/fme-proxy'
+  secrets:
+    smpSharedKubernetesSecrets:
+      - secretName: harness-shared-secrets
+        keys:
+          # Browser-facing proxy allowlist entry (proxy mode). May reach browsers; never map FME_SERVER_PROXY_KEY here.
+          # FME_CLIENT_SDK_KEY (real FME client key) is cloud-only: SMP has no cloud FME, so it is deliberately not set.
+          FME_CLIENT_PROXY_KEY: fmeClientProxyKey
   ingress:
     objects:
       # serves the UI at the root path; skipped when CG owns the root ingress
@@ -461,9 +474,10 @@ ng-auth-ui:
 fme-proxy:
   Split-Proxy-Chart:
     config:
-      # Offline snapshot mode needs no upstream SDK key; only the client key is read, from
-      # harness-shared-secrets (apiKeyKey is unused while snapshot.enabled is true).
+      # Offline snapshot mode needs no upstream SDK key (apiKeyKey is unused while snapshot.enabled is true).
+      # clientApiKeysKey is the derived "<FME_SERVER_PROXY_KEY>,<FME_CLIENT_PROXY_KEY>" allowlist built in
+      # harness-shared-secrets.yaml from fmeServerProxyKey + fmeClientProxyKey.
       useSealed: true
       sealed:
         secretName: harness-shared-secrets
-        clientApiKeysKey: fmeProxyClientKey
+        clientApiKeysKey: fmeProxyClientApiKeys
