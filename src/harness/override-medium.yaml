@@ -437,14 +437,14 @@ platform:
     autoscaling:
       enabled: false
     java:
-      memory: "1024m"
+      memory: "1792m"
     replicaCount: 1
     resources:
       limits:
-        memory: 1500Mi
+        memory: 2560Mi
       requests:
         cpu: 256m
-        memory: 1500Mi
+        memory: 2560Mi
   ui:
     autoscaling:
       enabled: false
