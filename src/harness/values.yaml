@@ -611,7 +611,7 @@ platform:
         image:
           registry: docker.io
           repository: harnesssecure/fme-proxy-snapshot
-          tag: "20261209-dbb015b23298"
+          tag: "20261214-dcb131e6210a"
   gateway:
     affinity: {}
     nodeSelector: {}
