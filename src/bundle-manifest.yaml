@@ -383,6 +383,8 @@ modules:
     bundle_type: combined
     requires: [platform]
     bucket_path: "data-infra"
+    exclude_full:
+      - schema-registry-backup-signed
     images:
       - kafka-operator-signed
       - kafka-operator-crd-updater-signed
@@ -391,7 +393,6 @@ modules:
       - schema-registry-signed
       - schema-compatibility-signed
       - schema-registry-prometheus-jmx-exporter-signed
-      - schema-registry-backup-signed
 
   ar:
     description: "Artifact Registry"
