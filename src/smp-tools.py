@@ -110,9 +110,9 @@ DEFAULT_IMAGE_ORG = os.environ.get('IMAGE_ORG', 'harnesssecure')
 # prefer a version suffix over a full tag so it survives unrelated tag bumps.
 RAW_IMAGE_EXCLUDE_PATTERNS = [
     r'index\.docker\.io/chaosnative:',
-    # Strimzi kafka-operator lists every supported Kafka version; 4.1.0 isn't signed.
-    r'/strimzi-kafka-signed:.*-kafka-4\.1\.0$',
-    r'/strimzi-kafka-connect-signed:.*-kafka-4\.1\.0$',
+    # Strimzi kafka-operator lists every supported Kafka version; the 4.x.x builds aren't signed.
+    r'/strimzi-kafka-signed:.*-kafka-4\.\d+\.\d+$',
+    r'/strimzi-kafka-connect-signed:.*-kafka-4\.\d+\.\d+$',
 ]
 _RAW_IMAGE_EXCLUDE_RE = [re.compile(p) for p in RAW_IMAGE_EXCLUDE_PATTERNS]
 
