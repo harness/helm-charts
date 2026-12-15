@@ -807,6 +807,8 @@ data-infra:
     connectors:
       postgres-registry-async-service:
         enabled: true
+        config:
+          snapshot.mode: "when_needed"
       debezium-mongo-component-cdc:
         enabled: true
       debezium-mongo-instance-ng-cdc:

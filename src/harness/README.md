@@ -425,6 +425,7 @@ docker.io/harnesssecure/ai-agents-signed:1.10.0
 | code.code-ui.tolerations | list | `[]` |  |
 | data-infra.kafka-connect-strimzi.connectors.debezium-mongo-component-cdc.enabled | bool | `true` |  |
 | data-infra.kafka-connect-strimzi.connectors.debezium-mongo-instance-ng-cdc.enabled | bool | `true` |  |
+| data-infra.kafka-connect-strimzi.connectors.postgres-registry-async-service.config."snapshot.mode" | string | `"when_needed"` |  |
 | data-infra.kafka-connect-strimzi.connectors.postgres-registry-async-service.enabled | bool | `true` |  |
 | data-infra.kafka-platform.nodePools.brokers.storage.type | string | `"jbod"` |  |
 | data-infra.kafka-platform.nodePools.brokers.storage.volumes[0].class | string | `""` |  |
