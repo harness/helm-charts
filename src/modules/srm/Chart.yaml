@@ -4,11 +4,11 @@ dependencies:
 - condition: global.ng.enabled
   name: cv-nextgen
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.79.8
+  version: 1.81.1
 - condition: global.ng.enabled
   name: le-nextgen
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.26.4
+  version: 1.29.0
 - condition: global.ng.enabled
   name: srm-ui
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts

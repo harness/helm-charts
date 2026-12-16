@@ -75,6 +75,10 @@ spec:
         - |
           set -u
 
+          # The harnesssecure/mongo image has no mongosh; use the legacy shell.
+          export HOME=/tmp
+          mongosh() { command mongo --norc "$@"; }
+
           fail() {
             echo "ERROR: $1"
             echo "The upgrade has been aborted to protect the gitFileCache collection."

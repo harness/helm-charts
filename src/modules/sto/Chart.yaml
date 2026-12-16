@@ -3,10 +3,10 @@ appVersion: 0.0.79001
 dependencies:
 - name: sto-core
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.219.0
+  version: 1.221.0
 - name: ticket-service
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.17.0
+  version: 1.21.0
 description: Helm chart for Harness STO
 name: sto
 type: application

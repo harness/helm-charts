@@ -3,13 +3,13 @@ appVersion: 1.0.0
 dependencies:
 - name: mcp-server-internal
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.203.0
+  version: 1.213.0
 - name: mcp-server-external
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.183.0
+  version: 1.193.0
 - name: acm
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.80.0
+  version: 1.101.0
 - name: ai-agents
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.10.0
