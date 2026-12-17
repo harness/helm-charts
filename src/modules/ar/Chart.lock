@@ -1,15 +1,18 @@
 dependencies:
 - name: registry-api
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.123.4
+  version: 1.128.1
 - name: registry-async-service
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.80.3
+  version: 1.85.0
 - name: ipqs-service
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.15.2
 - name: registry-processor
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.95.3
-digest: sha256:f9f9234d9081181c5dda7e2ea25a5345e598a78d36f97f2009d8662dd872b534
-generated: "2026-11-26T14:29:58.398843747Z"
+  version: 1.100.0
+- name: artifact-registry-ui
+  repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+  version: 1.26.0
+digest: sha256:a94de6aef5134f2c80831ef54cef28c71399f0bf46dff7f99dc26a2d4b176f34
+generated: "2026-12-17T04:17:03.794955+05:30"
