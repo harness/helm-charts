@@ -55,6 +55,15 @@ global:
     # -- Enable to install Harness Infrastructure As Code Management (IACM)
   iacm:
     enabled: false
+    # -- Enable to install the pricing API behind IACM cost estimation. It carries its own price
+    # data, so it needs no access to Infracost, but it adds a large image and database.
+    # Requires global.iacm.enabled. The price data needs the bundled Postgres to have at least
+    # 30Gi (platform.bootstrap.database.postgresql.primary.persistence.size); the demo, small,
+    # medium and large overrides give it 8Gi. Set the size before the first install, since
+    # changing it later does not resize the volume; an existing install has to be resized
+    # with scripts/update-pvc.sh.
+    costEstimation:
+      enabled: false
     # -- Enable to install Harness Data Platform
   data-infra:
     enabled: false
@@ -728,6 +737,12 @@ iacm:
     nodeSelector: {}
     tolerations: []
   iacm-manager:
+    affinity: {}
+    autoscaling:
+      enabled: false
+    nodeSelector: {}
+    tolerations: []
+  iac-cloud-pricing-api:
     affinity: {}
     autoscaling:
       enabled: false

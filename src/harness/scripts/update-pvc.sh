@@ -64,7 +64,7 @@ echo "Updating override file: $OVERRIDEFILE with new size $NEWSIZE"
 if [ "$DATABASE" == "mongodb" ]; then
     yq e -i ".platform.bootstrap.database.mongodb.persistence.size = \"$NEWSIZE\"" "$OVERRIDEFILE"
 elif [ "$DATABASE" == "postgresql" ]; then
-    yq e -i ".platform.bootstrap.database.postgresql.persistence.size = \"$NEWSIZE\"" "$OVERRIDEFILE"
+    yq e -i ".platform.bootstrap.database.postgresql.primary.persistence.size = \"$NEWSIZE\"" "$OVERRIDEFILE"
 elif [ "$DATABASE" == "minio" ]; then
     yq e -i ".platform.bootstrap.database.minio.persistence.size = \"$NEWSIZE\"" "$OVERRIDEFILE"
 elif [ "$DATABASE" == "timescaledb" ]; then

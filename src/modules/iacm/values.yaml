@@ -24,6 +24,20 @@ iac-server:
     image:
       repository: "harnesssecure/postgresql"
       tag: "16.16-bookworm"
+iac-cloud-pricing-api:
+  # The bundled price dump is loaded by an init Job, which has to survive one transient failure:
+  # with the chart default of 0 and restartPolicy Never, a single failure leaves an empty price
+  # table until the next upgrade. The load replaces the table in one transaction, so a retry is safe.
+  job:
+    backoffLimit: 3
+  secrets:
+    smpSharedKubernetesSecrets:
+      # The key iacm-manager sends as IACM_HARNESS_INFRACOST_API (it is mapped to iacmServiceToken
+      # below). Sharing it keeps the two in step across upgrades. Left to the chart it would be
+      # regenerated at random on every render and the API would answer 403.
+      - secretName: harness-shared-secrets
+        keys:
+          SELF_HOSTED_INFRACOST_API_KEY: iacmServiceToken
 iacm-manager:
   # JFR init container image
   jfr:
