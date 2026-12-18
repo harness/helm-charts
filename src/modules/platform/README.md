@@ -151,7 +151,6 @@ dependencies:
 | looker.gatewayAPI.policies.clientTraffic.sectionName | string | `"https-looker"` |  |
 | next-gen-ui.config.DEFAULT_HARNESS_AI_CONTAINER_IMAGE | string | `"harnesssecure/harness-ai-agent:latest"` |  |
 | next-gen-ui.config.ENV | string | `"SMP"` |  |
-| next-gen-ui.config.MARKETPLACE_AGENTS_ENABLED | string | `"false"` |  |
 | next-gen-ui.ingress.objects[0].annotations."nginx.ingress.kubernetes.io/use-regex" | string | `"true"` |  |
 | next-gen-ui.ingress.objects[0].name | string | `"harness-ui"` |  |
 | next-gen-ui.ingress.objects[0].paths[0].path | string | `"/(.*)"` |  |
