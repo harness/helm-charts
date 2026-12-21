@@ -3,14 +3,14 @@ appVersion: 0.0.79001
 dependencies:
 - name: iac-server
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.524.11
+  version: 1.559.1
 - name: iacm-manager
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.221.3
+  version: 1.240.0
 - condition: global.iacm.costEstimation.enabled
   name: iac-cloud-pricing-api
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.37.1
+  version: 1.26.0
 description: Helm chart for Harness IACM
 name: iacm
 type: application
