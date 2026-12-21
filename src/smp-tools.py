@@ -325,6 +325,15 @@ def get_image_variants(entry, section_variants, global_variants):
     return global_variants.get('variants', [])
 
 
+def companion_image_ref(base_ref, companion):
+    """Companion repo ref with the base image's tag; registry prefix is copied from base_ref (none if absent)."""
+    repo, _, tag = base_ref.rpartition(':')
+    first = repo.split('/', 1)[0]
+    has_registry = '/' in repo and ('.' in first or ':' in first or first == 'localhost')
+    prefix = f"{first}/" if has_registry else ''
+    return f"{prefix}{companion}:{tag}"
+
+
 def process_section(name, config, raw_images, global_variants):
     """
     Process a single module section uniformly.
@@ -388,10 +397,20 @@ def process_section(name, config, raw_images, global_variants):
         # Each @image= gets a unique name (short_name for base, short_name+variant for variants).
         match_iter = [matches[0]] if bundle_type == 'single' and matches else matches
 
+        companions = image_entry.get('companions', []) if isinstance(image_entry, dict) else []
+
         for match in match_iter:
             if not variants_only:
                 customer_lines.append(match)
                 resolved_images.append(match)
+
+            for companion in companions:
+                companion_ref = companion_image_ref(match, companion)
+                customer_lines.append(companion_ref)
+                resolved_images.append(companion_ref)
+                if bundle_type == 'single':
+                    internal_lines.append(f"# @image={companion.rsplit('/', 1)[-1]}")
+                internal_lines.append(companion_ref)
 
             if bundle_type == 'single':
                 if not variants_only:
