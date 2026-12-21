@@ -633,7 +633,7 @@ platform:
       image:
         registry: docker.io
         repository: harnesssecure/delegate
-        tag: 26.11.90508
+        tag: 26.11.90509
         digest: ""
   # -- log-service (taints, tolerations, and so on)
   log-service:
