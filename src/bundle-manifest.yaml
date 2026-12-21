@@ -48,7 +48,10 @@ modules:
       - vault-secret-loader
       - ui-signed
       - clickhouse
-      - split-proxy
+      # companions: extra repos sharing the base image tag (not in chart render)
+      - name: split-proxy
+        companions:
+          - splitsoftware/split-proxy-fips
       - fme-proxy-snapshot
       - name: delegate
         variants: [".minimal", ".minimal-fips"]
