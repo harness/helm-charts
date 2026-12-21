@@ -6,7 +6,7 @@ dependencies:
   version: 1.549.1
 - name: iacm-manager
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.237.0
+  version: 1.237.1
 description: Helm chart for Harness IACM
 name: iacm
 type: application
