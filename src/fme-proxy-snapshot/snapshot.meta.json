@@ -1,11 +1,11 @@
 {
   "source": "smp-fme-environment",
   "helmChartsBranch": "release/0.50.0",
-  "imageTag": "20261216-f18dec595a92",
+  "imageTag": "20261221-d44798de0570",
   "proxyImage": "splitsoftware/split-proxy:5.14.0",
-  "generatedAt": "2026-12-16T18:25:39Z",
-  "sha256": "f18dec595a92501b4c45f0eba8f6337c9a0f1bcab320c89927f2d8f67b752c14",
-  "identity": "0cebe8eddf22f1679e5e9fc8d2173aea2fc6e2bdf6ec582b239042302a09d3f0",
-  "sizeBytes": 5384,
-  "dataImage": "harness0.harness.io/oci/smp-docker/harnesssecure/fme-proxy-snapshot:20261216-f18dec595a92"
+  "generatedAt": "2026-12-21T08:28:58Z",
+  "sha256": "d44798de05705ed124d08b52ac09996479cccd16e99724bbfb3066026350a265",
+  "identity": "4187d22ae5837125b0177c7d04149adf6dd85a74e92198f944584fe2c2930b6e",
+  "sizeBytes": 5624,
+  "dataImage": "harness0.harness.io/oci/smp-docker/harnesssecure/fme-proxy-snapshot:20261221-d44798de0570"
 }
