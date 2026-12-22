@@ -1,9 +1,9 @@
 dependencies:
 - name: ci-manager
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.165.12
+  version: 1.170.3
 - name: ti-service
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.82.2
-digest: sha256:6b7ef0a4177ee139459fd665402616ba8126a885b1434beb7f44ee966318c1bf
-generated: "2026-11-26T14:30:11.64554003Z"
+  version: 1.83.1
+digest: sha256:18a3b3124faa016490c3e50c6c5a6e5e6031af1d70e4bcc4daf2d13169a7c5f1
+generated: "2026-12-22T06:34:29.332241807Z"

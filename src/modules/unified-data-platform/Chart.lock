@@ -1,18 +1,18 @@
 dependencies:
 - name: config-service
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 0.1.195
+  version: 0.1.214
 - name: schema-service
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 0.30.6
+  version: 0.34.7
 - name: onboarding-service
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 0.14.244
+  version: 0.15.58
 - name: query-service
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 0.90.5
+  version: 0.96.3
 - name: dashboard-ui
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.118.3
-digest: sha256:3fd314244682906455459da2830835b01abe30f95791c41686ed2c2d217fd28f
-generated: "2026-11-26T14:29:57.201968379Z"
+  version: 1.125.0
+digest: sha256:125fe11b9de8026a731cbb72eaf81a371372fccd420b67330db684b58c982e5d
+generated: "2026-12-22T06:34:21.561177394Z"

@@ -1,18 +1,18 @@
 dependencies:
 - name: code-api
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.110.2
+  version: 1.113.0
 - name: code-gitrpc
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.110.0
+  version: 1.113.0
 - name: code-githa
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.110.0
+  version: 1.113.0
 - name: code-search
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.110.0
+  version: 1.113.0
 - name: code-ui
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.96.2
-digest: sha256:0f9b2ea8f8999e76ea705958eda7138b55b0e6cde1226792c7d16406b667a069
-generated: "2026-11-26T14:29:59.222267974Z"
+  version: 1.126.1
+digest: sha256:6534103b54816156c82853cec38eb3a57904758f2124f621eefa40d6a618b53b
+generated: "2026-12-22T06:34:30.065871373Z"

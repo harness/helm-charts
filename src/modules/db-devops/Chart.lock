@@ -1,6 +1,6 @@
 dependencies:
 - name: db-devops-service
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.122.1
-digest: sha256:22d5d20bff2cc166c2e02a86759dfab81837d717ce08406041d44bdaf7790463
-generated: "2026-11-26T14:29:55.763778784Z"
+  version: 1.126.2
+digest: sha256:89f60c04fd2288ae1b67675cacd0fafecf5847aed3956b6cc9fac2697569faee
+generated: "2026-12-22T06:34:19.616050861Z"
