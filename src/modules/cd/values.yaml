@@ -16,4 +16,4 @@ gitops:
   agentRedisImage:
     image:
       repository: harnesssecure/redis
-      tag: "7.4.9-jammy"
+      tag: "7.4.12"

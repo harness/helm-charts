@@ -611,7 +611,7 @@ platform:
         image:
           registry: docker.io
           repository: harnesssecure/fme-proxy-snapshot
-          tag: "20261120-f2112499c86d"
+          tag: "20261221-d44798de0570"
   gateway:
     affinity: {}
     nodeSelector: {}
@@ -626,14 +626,14 @@ platform:
     # -- Feature Flags
     featureFlags:
       # -- Additional Feature Flag (placeholder to add any other featureFlags)
-      ADDITIONAL: "UDP_ENABLE_DASHBOARDS_2_0,UDP_DISABLE_DASHBOARDS_DATA_EXPORT,UDP_LOOKER_ENABLED"
+      ADDITIONAL: ""
     nodeSelector: {}
     tolerations: {}
     immutable_delegate_docker_image:
       image:
         registry: docker.io
         repository: harnesssecure/delegate
-        tag: 26.10.90323
+        tag: 26.11.90509
         digest: ""
   # -- log-service (taints, tolerations, and so on)
   log-service:

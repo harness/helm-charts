@@ -4,7 +4,7 @@ This readme provides the basic instructions to deploy Harness using a Helm chart
 
 Helm Chart for deploying Harness.
 
-![Version: 0.49.0](https://img.shields.io/badge/Version-0.49.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 1.0.80917](https://img.shields.io/badge/AppVersion-1.0.80917-informational?style=flat-square)
+![Version: 0.50.0](https://img.shields.io/badge/Version-0.50.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 1.0.80917](https://img.shields.io/badge/AppVersion-1.0.80917-informational?style=flat-square)
 
 For full release notes, go to [Self-Managed Enterprise Edition release notes](https://developer.harness.io/release-notes/self-managed-enterprise-edition).
 
@@ -83,110 +83,114 @@ If your cluster is in an air-gapped environment, your deployment requires the fo
 ```
 ## Core Platform Services (Required for all installations)
 docker.io/envoyproxy/gateway:v1.8.6
-docker.io/envoyproxy/ratelimit:f4e76690
+docker.io/envoyproxy/ratelimit:a7a61514
 docker.io/envoyproxy/envoy:distroless-v1.38.8
-docker.io/harnesssecure/deploy-crds-job:1.17.0
+docker.io/harnesssecure/deploy-crds-job:1.17.2
 docker.io/busybox:1.37.0
-docker.io/harnesssecure/ci-scm-signed:1.72.0
-docker.io/harnesssecure/template-service-signed:1.175.3
-docker.io/harnesssecure/platform-service-signed:1.157.0
-docker.io/harnesssecure/pipeline-service-signed:1.213.5
-docker.io/harnesssecure/ng-manager-signed:1.175.9
-docker.io/harnesssecure/nextgenui-signed:1.162.8
-docker.io/harnesssecure/platform-ui-signed:1.864.6
-docker.io/harnesssecure/minio:RELEASE.2025-10-15T17-29-55Z-jammy
-docker.io/harnesssecure/log-service-signed:1.59.0
-docker.io/harnesssecure/cdcdata-signed:1.70.0
-docker.io/harnesssecure/accesscontrol-service-signed:1.355.0
+docker.io/harnesssecure/ci-scm-signed:1.74.0
+docker.io/harnesssecure/template-service-signed:1.179.2
+docker.io/harnesssecure/platform-service-signed:1.161.2
+docker.io/harnesssecure/pipeline-service-signed:1.217.2
+docker.io/harnesssecure/ng-manager-signed:1.179.9
+docker.io/harnesssecure/nextgenui-signed:1.166.1
+docker.io/harnesssecure/platform-ui-signed:1.870.4
+docker.io/harnesssecure/minio:0.20261123-hhi
+docker.io/harnesssecure/log-service-signed:1.64.1
+docker.io/harnesssecure/cdcdata-signed:1.72.0
+docker.io/harnesssecure/accesscontrol-service-signed:1.357.4
 docker.io/harnesssecure/delegate-proxy-signed:1.12.0
-docker.io/harnesssecure/gateway-signed:1.79.0
+docker.io/harnesssecure/gateway-signed:1.89.2
 docker.io/harnesssecure/helm-init-container:1.10.0
-docker.io/harnesssecure/harness-db-migrator-signed:2.108.0
-docker.io/harnesssecure/manager-signed:1.174.7
-docker.io/harnesssecure/mongo:8.0.34-jammy
-docker.io/harnesssecure/ng-auth-ui-signed:1.39.0
-docker.io/harnesssecure/redis:7.4.9-jammy
-docker.io/harnesssecure/postgresql:14.25-bookworm
+docker.io/harnesssecure/harness-db-migrator-signed:2.120.1
+docker.io/harnesssecure/manager-signed:1.178.6
+docker.io/harnesssecure/mongo:8.0.38-hhi
+docker.io/harnesssecure/ng-auth-ui-signed:1.67.0
+docker.io/harnesssecure/redis:7.4.12
 docker.io/harnesssecure/postgresql:16.16-bookworm
-docker.io/harnesssecure/policy-mgmt:1.77.2
-docker.io/harnesssecure/smp-service-discovery-server-signed:0.88.2
-docker.io/harnesssecure/audit-event-streaming-signed:1.121.0
+docker.io/harnesssecure/policy-mgmt:1.78.0
+docker.io/harnesssecure/smp-service-discovery-server-signed:1.114.2
+docker.io/harnesssecure/audit-event-streaming-signed:1.125.1
 docker.io/harnesssecure/queue-service-signed:1.18.0
-docker.io/harnesssecure/resource-hierarchy-service-signed:1.63.0
-docker.io/harnesssecure/service-discovery-collector:0.88.0
-docker.io/harnesssecure/ng-dashboard-aggregator-signed:1.142.0
-docker.io/harnesssecure/redis_exporter:1.94.0-jammy
-docker.io/prometheuscommunity/postgres-exporter:v0.20.1
-docker.io/harnesssecure/mongodb-exporter:0.53.0-jammy
+docker.io/harnesssecure/resource-hierarchy-service-signed:1.66.1
+docker.io/harnesssecure/service-discovery-collector:1.114.1
+docker.io/harnesssecure/ng-dashboard-aggregator-signed:1.146.1
+docker.io/harnesssecure/redis_exporter:1.99-hhi
+docker.io/harnesssecure/postgres-exporter:0.21-hhi
+docker.io/harnesssecure/mongodb-exporter:0.54-hhi
 harnesssecure/vault-secret-loader:1.0.11
 docker.io/harnesssecure/ui-signed:1.36.3
-docker.io/harnesssecure/pg-upgrader:14-to-16
-docker.io/harnesssecure/clickhouse:25.12.5-jammy
-docker.io/harnesssecure/delegate:26.10.90323.minimal
-docker.io/harnesssecure/delegate:26.10.90323.minimal-fips
+docker.io/harnesssecure/clickhouse:25.11.9-hhi
+splitsoftware/split-proxy:5.14.1
+splitsoftware/split-proxy-fips:5.14.1
+docker.io/harnesssecure/fme-proxy-snapshot:20261221-d44798de0570
+docker.io/harnesssecure/delegate:26.11.90509.minimal
+docker.io/harnesssecure/delegate:26.11.90509.minimal-fips
 
 ### Platform Agents
-docker.io/harnesssecure/delegate:26.10.90323
-docker.io/harnesssecure/delegate:26.10.90323.minimal
-docker.io/harnesssecure/delegate:26.10.90323.minimal-fips
-docker.io/harnesssecure/delegate:26.10.90323-fips
+docker.io/harnesssecure/delegate:26.11.90509
+docker.io/harnesssecure/delegate:26.11.90509.minimal
+docker.io/harnesssecure/delegate:26.11.90509.minimal-fips
+docker.io/harnesssecure/delegate:26.11.90509-fips
 docker.io/harnesssecure/upgrader:1.12.0
 docker.io/harnesssecure/upgrader:1.12.0-fips
 
 ## Harness Operator
-docker.io/harnesssecure/tiw-airgap:0.49.0
+docker.io/harnesssecure/tiw-airgap:0.50.0
 docker.io/harnesssecure/platform-installer-min:1.0.12
 
 ### Dashboard
-docker.io/harnesssecure/looker-signed:1.28.7
-docker.io/harnesssecure/dashboard-service-signed:1.135.0
+docker.io/harnesssecure/looker-signed:1.28.8
+docker.io/harnesssecure/dashboard-service-signed:1.136.0
 docker.io/harnesssecure/statsd-exporter:5.0-prometheus-busybox-2
 
 ## Continuous Deployment
-docker.io/harnesssecure/gitops-service-signed:1.70.3
-docker.io/harnesssecure/cv-nextgen-signed:1.79.8
-docker.io/harnesssecure/le-nextgen-signed:1.26.4
+docker.io/harnesssecure/gitops-service-signed:1.71.8
+docker.io/harnesssecure/cv-nextgen-signed:1.81.5
+docker.io/harnesssecure/le-nextgen-signed:1.29.0
 docker.io/harnesssecure/srm-ui-signed:1.16.2
 
 ### CD Deployment Plugins
 harnesssecure/drone-git:1.7.26-rootless
+harnesssecure/drone-git:1.7.27-rootless
 harnesssecure/download-aws-s3:1.5.0-rootless-linux
-harnesssecure/download-google-cloud-storage:0.0.9-linux-amd64
+harnesssecure/download-google-cloud-storage:0.0.11-linux-amd64
 harnesssecure/download-harness-store:1.0.4-rootless-linux
-harnesssecure/aws-sam-plugin:nodejs22.x-1.170.0-1.5.9-beta-linux-amd64
+harnesssecure/aws-sam-plugin:nodejs22.x-1.174.1-1.5.12-beta-linux-amd64
 
 ### CD Agents
-docker.io/harnesssecure/argocd:v3.5.6
-docker.io/harnesssecure/gitops-agent:v0.130.1
+docker.io/harnesssecure/argocd:v3.5.12
+docker.io/harnesssecure/gitops-agent:v0.131.7
 docker.io/harnesssecure/haproxy:3.4.7-alpine3.24
 docker.io/harnesssecure/shellcheck:v0.11.0
-docker.io/harnesssecure/gitops-agent-installer-helper:v0.3.3
+docker.io/harnesssecure/gitops-agent-installer-helper:v0.3.4
 
 ## Continuous Integration
-docker.io/harnesssecure/ci-manager-signed:1.165.12
-docker.io/harnesssecure/ti-service-signed:1.82.2
+docker.io/harnesssecure/ci-manager-signed:1.170.3
+docker.io/harnesssecure/ti-service-signed:1.83.1
 harnesssecure/ci-addon:1.18.43
-harnesssecure/ci-addon:1.18.44
+harnesssecure/ci-addon:1.18.50
 harnesssecure/ci-addon:rootless-1.18.43
-harnesssecure/ci-addon:rootless-1.18.44
+harnesssecure/ci-addon:rootless-1.18.50
 harnesssecure/ci-lite-engine:1.18.43
-harnesssecure/ci-lite-engine:1.18.44
+harnesssecure/ci-lite-engine:1.18.50
 harnesssecure/ci-lite-engine:rootless-1.18.43
-harnesssecure/ci-lite-engine:rootless-1.18.44
+harnesssecure/ci-lite-engine:rootless-1.18.50
 
 ### CI Build Plugins
 harnesssecure/drone-git:1.7.26-rootless
+harnesssecure/drone-git:1.7.27-rootless
 harnesssecure/harness-cache-server:1.7.32
+harnesssecure/harness-cache-server:1.7.34
 harnesssecure/kaniko:1.13.15
 harnesssecure/kaniko-acr:1.13.15
 harnesssecure/kaniko-ecr:1.13.15
-harnesssecure/kaniko-gcr:1.13.15
 harnesssecure/kaniko-gar:1.13.15
-harnesssecure/artifactory:1.9.6
+harnesssecure/kaniko-gcr:1.13.15
+harnesssecure/artifactory:1.9.8
 harnesssecure/gcs:1.6.16
-harnesssecure/cache:1.10.21
+harnesssecure/cache:1.10.28
 harnesssecure/s3:1.8.5
-harnesssecure/buildx:1.3.35
+harnesssecure/buildx:1.3.36
 harnesssecure/buildx-acr:1.5.16
 harnesssecure/buildx-ecr:1.5.16
 harnesssecure/buildx-gar:1.5.16
@@ -200,12 +204,22 @@ harnesssecure/har-plugin:1.0.8
 harnesssecure/har-plugin:1.0.9
 
 ## Security Testing Orchestration
-docker.io/harnesssecure/stocore-signed:1.219.0
-docker.io/harnesssecure/ticket-service-signed:1.17.0
+docker.io/harnesssecure/stocore-signed:1.221.0
+docker.io/harnesssecure/ticket-service-signed:1.21.0
 docker.io/harnesssecure/refid-cache:latest
 harnesssecure/refid-cache:latest
 harnesssecure/sto-plugin:latest
 harnesssecure/sto-plugin:latest-fips
+
+### SCS and STO Agent Plugins
+harnesssecure/scs-remediation-agent:latest
+harnesssecure/scs-remediation-toolchain:latest
+harnesssecure/fp-triage-pre-plugin:latest
+harnesssecure/fp-triage-post-plugin:latest
+harnesssecure/remediation-pre-plugin:latest
+harnesssecure/remediation-post-plugin:latest
+harnesssecure/sca-dedup-pre-plugin:latest
+harnesssecure/sca-dedup-post-plugin:latest
 
 ### STO Security Scanners
 harnesssecure/anchore-job-runner:latest
@@ -235,6 +249,7 @@ harnesssecure/nmap-job-runner:latest
 harnesssecure/osv-job-runner:latest
 harnesssecure/osv-job-runner:latest-fips
 harnesssecure/owasp-dependency-check-job-runner:latest
+harnesssecure/owasp-dependency-check-job-runner:latest-fips
 harnesssecure/prowler-job-runner:latest
 harnesssecure/semgrep-job-runner:latest
 harnesssecure/semgrep-job-runner:latest-fips
@@ -249,118 +264,120 @@ harnesssecure/twistlock-job-runner:latest-fips
 harnesssecure/veracode-agent-job-runner:latest
 harnesssecure/whitesource-agent-job-runner:latest
 harnesssecure/wiz-job-runner:latest
+harnesssecure/wiz-job-runner:latest-fips
 harnesssecure/zap-job-runner:latest
 
 ## Feature Flags
-docker.io/harnesssecure/ff-cron-signed:1.1248.0
-docker.io/harnesssecure/ff-server-analytics-db-migration-signed:1.1248.0
-docker.io/harnesssecure/ff-server-primary-db-migration-signed:1.1248.0
-docker.io/harnesssecure/ff-service-signed:1.1248.0
+docker.io/harnesssecure/ff-cron-signed:1.1254.0
+docker.io/harnesssecure/ff-server-analytics-db-migration-signed:1.1254.0
+docker.io/harnesssecure/ff-server-primary-db-migration-signed:1.1254.0
+docker.io/harnesssecure/ff-service-signed:1.1254.0
 docker.io/harnesssecure/ff-pushpin-signed:1.1150.0
 docker.io/harnesssecure/ff-pushpin-worker-signed:1.1150.0
 
 ## Cloud Cost Management
-docker.io/harnesssecure/batch-processing-signed:1.107.10
+docker.io/harnesssecure/batch-processing-signed:1.108.9
 docker.io/harnesssecure/ce-anomaly-detection-signed:1.42.5
 docker.io/harnesssecure/ce-cloud-info-signed:1.27.0
-docker.io/harnesssecure/ce-nextgen-signed:1.109.13
-docker.io/harnesssecure/event-service-signed:1.25.1
-docker.io/harnesssecure/ng-ce-ui:1.105.3
+docker.io/harnesssecure/ce-nextgen-signed:1.110.10
+docker.io/harnesssecure/event-service-signed:1.28.2
+docker.io/harnesssecure/ng-ce-ui:1.106.5
 docker.io/harnesssecure/telescopes-signed:1.19.0
 docker.io/harnesssecure/ccm-gcp-smp-signed:1000158
 
 ## Chaos Engineering
-docker.io/harnesssecure/smp-chaos-k8s-ifs-signed:1.107.1
-docker.io/harnesssecure/smp-chaos-linux-infra-controller-signed:1.107.1
-docker.io/harnesssecure/smp-chaos-linux-infra-server-signed:1.107.3
-docker.io/harnesssecure/smp-chaos-manager-signed:1.107.3
-docker.io/harnesssecure/smp-chaos-web-signed:1.107.3
-docker.io/harnesssecure/source-probe:main-latest
-docker.io/harnesssecure/smp-chaos-bg-processor-signed:1.107.3
-docker.io/harnesssecure/chaos-machine-ifc-signed:1.107.0
-docker.io/harnesssecure/chaos-machine-ifs-signed:1.107.1
-docker.io/harnesssecure/enterprise-chaos-hub-signed:1.107.3
-docker.io/harnesssecure/load-test-manager-signed:1.30.3
-docker.io/harnesssecure/rt-agent-signed:1.12.1
+docker.io/harnesssecure/smp-chaos-k8s-ifs-signed:1.114.9
+docker.io/harnesssecure/smp-chaos-linux-infra-controller-signed:1.114.2
+docker.io/harnesssecure/smp-chaos-linux-infra-server-signed:1.114.3
+docker.io/harnesssecure/smp-chaos-manager-signed:1.114.7
+docker.io/harnesssecure/smp-chaos-web-signed:1.114.1
+docker.io/harnesssecure/source-probe:1.114.2
+docker.io/harnesssecure/smp-chaos-bg-processor-signed:1.114.7
+docker.io/harnesssecure/chaos-machine-ifc-signed:1.114.1
+docker.io/harnesssecure/chaos-machine-ifs-signed:1.114.2
+docker.io/harnesssecure/enterprise-chaos-hub-signed:1.114.7
+docker.io/harnesssecure/load-test-manager-signed:1.114.2
+docker.io/harnesssecure/rt-agent-signed:1.114.2
 
 ### Chaos Engineering Plugins
-docker.io/harnesssecure/chaos-log-watcher:1.107.0
-docker.io/harnesssecure/chaos-ddcr:1.107.0
-docker.io/harnesssecure/chaos-ddcr-faults:1.107.0
-docker.io/harnesssecure/chaos-event-watcher:1.107.0
-docker.io/harnesssecure/load-test-runner:1.30.0
+docker.io/harnesssecure/chaos-log-watcher:1.114.0
+docker.io/harnesssecure/chaos-ddcr:1.114.3
+docker.io/harnesssecure/chaos-ddcr-faults:1.114.3
+docker.io/harnesssecure/chaos-event-watcher:1.114.1
+docker.io/harnesssecure/load-test-runner:1.114.2
 
 ## Supply Chain Security
-docker.io/harnesssecure/ssca-manager-signed:1.77.3
-docker.io/harnesssecure/ssca-ui-signed:0.62.0
-docker.io/harnesssecure/component-service-signed:1.27.3
-docker.io/harnesssecure/component-analysis-service-signed:1.25.3
+docker.io/harnesssecure/ssca-manager-signed:1.78.8
+docker.io/harnesssecure/ssca-ui-signed:0.64.1
+docker.io/harnesssecure/component-service-signed:1.27.5
+docker.io/harnesssecure/component-analysis-service-signed:1.25.5
 
 ### SCS Plugins
-harnesssecure/ssca-plugin:0.69.1
-harnesssecure/slsa-plugin:0.69.1
-harnesssecure/ssca-cdxgen-plugin:0.69.1
-harnesssecure/ssca-compliance-plugin:0.69.1
-harnesssecure/ssca-artifact-signing-plugin:0.69.1
-harnesssecure/ssca-ai-bom-plugin:0.69.1
+harnesssecure/ssca-plugin:0.74.1
+harnesssecure/slsa-plugin:0.74.1
+harnesssecure/ssca-cdxgen-plugin:0.74.1
+harnesssecure/ssca-compliance-plugin:0.74.1
+harnesssecure/ssca-artifact-signing-plugin:0.74.1
+harnesssecure/ssca-ai-bom-plugin:0.74.1
 
 ## Database DevOps
-docker.io/harnesssecure/db-devops-service-signed:1.122.1
+docker.io/harnesssecure/db-devops-service-signed:1.126.2
 
 ## Code Repository
-docker.io/harnesssecure/code-api-signed:1.110.2
-docker.io/harnesssecure/code-githa-signed:1.110.0
-docker.io/harnesssecure/code-gitrpc-signed:1.110.0
-docker.io/harnesssecure/code-search-signed:1.110.0
-docker.io/harnesssecure/code-ui-signed:1.96.2
+docker.io/harnesssecure/code-api-signed:1.113.0
+docker.io/harnesssecure/code-githa-signed:1.113.0
+docker.io/harnesssecure/code-gitrpc-signed:1.113.0
+docker.io/harnesssecure/code-search-signed:1.113.0
+docker.io/harnesssecure/code-ui-signed:1.126.1
 
 ## Infrastructure as Code Management
-docker.io/harnesssecure/iac-server-signed:1.524.11
-docker.io/harnesssecure/iacm-manager-signed:1.221.3
+docker.io/harnesssecure/iac-server-signed:1.549.1
+docker.io/harnesssecure/iacm-manager-signed:1.237.1
 
 ### IACM Plugins
 harnesssecure/ci-addon:1.18.43
-harnesssecure/ci-addon:1.18.44
+harnesssecure/ci-addon:1.18.50
 harnesssecure/ci-addon:rootless-1.18.43
-harnesssecure/ci-addon:rootless-1.18.44
+harnesssecure/ci-addon:rootless-1.18.50
 harnesssecure/ci-lite-engine:1.18.43
-harnesssecure/ci-lite-engine:1.18.44
+harnesssecure/ci-lite-engine:1.18.50
 harnesssecure/ci-lite-engine:rootless-1.18.43
-harnesssecure/ci-lite-engine:rootless-1.18.44
+harnesssecure/ci-lite-engine:rootless-1.18.50
 harnesssecure/drone-git:1.7.26-rootless
+harnesssecure/drone-git:1.7.27-rootless
 harnesssecure/harness_terraform:latest
 harnesssecure/harness_terraform_vm:latest
 
 ## Unified Data Platform (UDP) Services
-docker.io/harnesssecure/config-service-signed:0.1.195
-docker.io/harnesssecure/schema-service-signed:0.30.6
-docker.io/harnesssecure/onboarding-service-signed:0.14.244
-docker.io/harnesssecure/query-service-signed:0.90.5
-docker.io/harnesssecure/dashboard-ui-signed:1.118.3
+docker.io/harnesssecure/config-service-signed:0.1.214
+docker.io/harnesssecure/schema-service-signed:0.34.7
+docker.io/harnesssecure/onboarding-service-signed:0.15.58
+docker.io/harnesssecure/query-service-signed:0.96.3
+docker.io/harnesssecure/dashboard-ui-signed:1.125.0
 
 ## Data Infrastructure
-docker.io/harnesssecure/kafka-operator-signed:1.20.3
-docker.io/harnesssecure/kafka-operator-crd-updater-signed:1.20.3
-docker.io/harnesssecure/strimzi-kafka-signed:1.20.3-kafka-4.1.1
-docker.io/harnesssecure/strimzi-kafka-signed:1.20.3-kafka-4.2.0
-docker.io/harnesssecure/strimzi-kafka-connect-signed:1.20.3-kafka-4.1.1
-docker.io/harnesssecure/strimzi-kafka-connect-signed:1.20.3-kafka-4.2.0
-docker.io/harnesssecure/schema-registry-signed:1.13.17
-docker.io/harnesssecure/schema-compatibility-signed:1.13.17
-docker.io/harnesssecure/schema-registry-prometheus-jmx-exporter-signed:1.13.17
-docker.io/harnesssecure/schema-registry-backup-signed:1.13.17
+docker.io/harnesssecure/kafka-operator-signed:1.22.0
+docker.io/harnesssecure/kafka-operator-crd-updater-signed:1.22.0
+docker.io/harnesssecure/strimzi-kafka-signed:1.21.1-kafka-4.3.2
+docker.io/harnesssecure/strimzi-kafka-signed:1.22.0-kafka-4.2.0
+docker.io/harnesssecure/strimzi-kafka-signed:1.22.0-kafka-4.3.2
+docker.io/harnesssecure/strimzi-kafka-connect-signed:1.22.0-kafka-4.2.0
+docker.io/harnesssecure/strimzi-kafka-connect-signed:1.22.0-kafka-4.3.2
+docker.io/harnesssecure/schema-registry-signed:1.14.4
+docker.io/harnesssecure/schema-compatibility-signed:1.14.4
+docker.io/harnesssecure/schema-registry-prometheus-jmx-exporter-signed:1.14.4
 
 ## Artifact Registry
-docker.io/harnesssecure/registry-api-signed:1.123.4
-docker.io/harnesssecure/registry-async-service-signed:1.80.3
-docker.io/harnesssecure/registry-processor-signed:1.95.3
+docker.io/harnesssecure/registry-api-signed:1.126.2
+docker.io/harnesssecure/registry-async-service-signed:1.83.0
+docker.io/harnesssecure/registry-processor-signed:1.98.0
 docker.io/harnesssecure/ipqs-service-signed:1.15.2
 docker.io/harnesssecure/ip-data-bundle-ipqs-signed:0.1.54-ipqs.1
 
 ## GenAI
-docker.io/harnesssecure/mcp-server-signed:1.203.0
-docker.io/harnesssecure/mcp-server-external-signed:1.183.0
-docker.io/harnesssecure/acm-signed:1.80.0
+docker.io/harnesssecure/mcp-server-signed:1.213.0
+docker.io/harnesssecure/mcp-server-external-signed:1.193.0
+docker.io/harnesssecure/acm-signed:1.101.0
 harnesssecure/harness-ai-agent:latest
 docker.io/harnesssecure/ai-agents-signed:1.10.0
 
@@ -527,6 +544,7 @@ docker.io/harnesssecure/ai-agents-signed:1.10.0
 | global.genai | object | `{"enabled":false}` | Enable to install Harness GenAI |
 | global.ha | bool | `true` | High availability: deploy 3 mongodb pods instead of 1. Not recommended for evaluation or POV |
 | global.iacm.enabled | bool | `false` |  |
+| global.ignoreGlobalImageOverrides | bool | `false` | Need it for fme-proxy to use global imageRegistry and imagePullSecrets |
 | global.imagePullSecrets | list | `[]` | Image Pull Secrets List for Harness SMP Images |
 | global.imageRegistry | string | `""` | This private Docker image registry will override any registries that are defined in subcharts. |
 | global.ingress | object | `{"className":"harness","compatibilityHosts":["envoy-gateway-proxy-envoy-gateway","harness-ingress-controller"],"enabled":false,"hosts":["myhost.example.com"],"ingressGatewayServiceUrl":"","objects":{"annotations":{},"grpcRoutes":[],"ingress":[]},"tls":{"enabled":true,"secretName":"harness-cert"}}` | - Set `ingress.enabled` to `true` to create Kubernetes *Ingress* objects for Nginx. |
@@ -589,6 +607,7 @@ docker.io/harnesssecure/ai-agents-signed:1.10.0
 | iacm.iacm-manager.autoscaling.enabled | bool | `false` |  |
 | iacm.iacm-manager.nodeSelector | object | `{}` |  |
 | iacm.iacm-manager.tolerations | list | `[]` |  |
+| pg-upgrade.enabled | bool | `false` |  |
 | pg-upgrade.post-upgrade.image.registry | string | `"docker.io"` |  |
 | pg-upgrade.post-upgrade.image.repository | string | `"harnesssecure/postgresql"` |  |
 | pg-upgrade.post-upgrade.image.tag | string | `"16.16-bookworm"` |  |
@@ -656,13 +675,13 @@ docker.io/harnesssecure/ai-agents-signed:1.10.0
 | platform.change-data-capture | object | `{"affinity":{},"nodeSelector":{},"tolerations":[]}` | change-data-capture settings (taints, tolerations, and so on) |
 | platform.delegate-proxy | object | `{"affinity":{},"nodeSelector":{},"tolerations":[]}` | delegate proxy settings (taints, tolerations, and so on) |
 | platform.envoy-gateway | object | `{"deployCRDsJob":{"enabled":false},"enabled":false,"envoyConfiguration":{"deployment":{"envoyGateway":{"resources":{"limits":{"memory":"1024Mi"},"requests":{"cpu":"100m","memory":"256Mi"}}},"pod":{"affinity":{"podAntiAffinity":{"preferredDuringSchedulingIgnoredDuringExecution":[{"podAffinityTerm":{"labelSelector":{"matchLabels":{"control-plane":"envoy-gateway"}},"topologyKey":"kubernetes.io/hostname"},"weight":100}]}}},"replicas":2},"podDisruptionBudget":{"minAvailable":1}}}` | gateway settings (taints, tolerations, and so on) |
-| platform.fme-proxy | object | `{"Split-Proxy-Chart":{"affinity":{},"nodeSelector":{},"snapshot":{"enabled":true,"image":{"registry":"docker.io","repository":"harnesssecure/fme-proxy-snapshot","tag":"20261120-f2112499c86d"}},"tolerations":[]},"enabled":true}` | fme-proxy (FME Split Proxy, offline SDK source for Harness feature flags). Scheduling keys (affinity, nodeSelector, tolerations) are set under Split-Proxy-Chart. |
+| platform.fme-proxy | object | `{"Split-Proxy-Chart":{"affinity":{},"nodeSelector":{},"snapshot":{"enabled":true,"image":{"registry":"docker.io","repository":"harnesssecure/fme-proxy-snapshot","tag":"20261221-d44798de0570"}},"tolerations":[]},"enabled":true}` | fme-proxy (FME Split Proxy, offline SDK source for Harness feature flags). Scheduling keys (affinity, nodeSelector, tolerations) are set under Split-Proxy-Chart. |
 | platform.gateway.affinity | object | `{}` |  |
 | platform.gateway.nodeSelector | object | `{}` |  |
 | platform.gateway.tolerations | list | `[]` |  |
-| platform.harness-manager | object | `{"affinity":{},"featureFlags":{"ADDITIONAL":"UDP_ENABLE_DASHBOARDS_2_0,UDP_DISABLE_DASHBOARDS_DATA_EXPORT,UDP_LOOKER_ENABLED"},"immutable_delegate_docker_image":{"image":{"digest":"","registry":"docker.io","repository":"harnesssecure/delegate","tag":"26.10.90323"}},"nodeSelector":{},"tolerations":{},"upgrader_docker_image":{"image":{"tag":"1.12.0"}}}` | harness-manager (taints, tolerations, and so on) |
-| platform.harness-manager.featureFlags | object | `{"ADDITIONAL":"UDP_ENABLE_DASHBOARDS_2_0,UDP_DISABLE_DASHBOARDS_DATA_EXPORT,UDP_LOOKER_ENABLED"}` | Feature Flags |
-| platform.harness-manager.featureFlags.ADDITIONAL | string | `"UDP_ENABLE_DASHBOARDS_2_0,UDP_DISABLE_DASHBOARDS_DATA_EXPORT,UDP_LOOKER_ENABLED"` | Additional Feature Flag (placeholder to add any other featureFlags) |
+| platform.harness-manager | object | `{"affinity":{},"featureFlags":{"ADDITIONAL":""},"immutable_delegate_docker_image":{"image":{"digest":"","registry":"docker.io","repository":"harnesssecure/delegate","tag":"26.11.90509"}},"nodeSelector":{},"tolerations":{},"upgrader_docker_image":{"image":{"tag":"1.12.0"}}}` | harness-manager (taints, tolerations, and so on) |
+| platform.harness-manager.featureFlags | object | `{"ADDITIONAL":""}` | Feature Flags |
+| platform.harness-manager.featureFlags.ADDITIONAL | string | `""` | Additional Feature Flag (placeholder to add any other featureFlags) |
 | platform.log-service | object | `{"affinity":{},"nodeSelector":{},"tolerations":[]}` | log-service (taints, tolerations, and so on) |
 | platform.looker.affinity | object | `{}` |  |
 | platform.looker.nodeSelector | object | `{}` |  |
@@ -684,8 +703,8 @@ docker.io/harnesssecure/ai-agents-signed:1.10.0
 | postmigrationCheck.enabled | bool | `true` |  |
 | postmigrationCheck.image.pullPolicy | string | `"IfNotPresent"` |  |
 | postmigrationCheck.image.registry | string | `"docker.io"` |  |
-| postmigrationCheck.image.repository | string | `"busybox"` |  |
-| postmigrationCheck.image.tag | string | `"1.37.0"` |  |
+| postmigrationCheck.image.repository | string | `"harnesssecure/postgresql"` |  |
+| postmigrationCheck.image.tag | string | `"16.16-bookworm"` |  |
 | postmigrationCheck.nodeSelector | object | `{}` |  |
 | postmigrationCheck.resources.limits.cpu | string | `"100m"` |  |
 | postmigrationCheck.resources.limits.memory | string | `"128Mi"` |  |
@@ -705,4 +724,4 @@ docker.io/harnesssecure/ai-agents-signed:1.10.0
 | upgrades.versionLookups.enabled | bool | `true` |  |
 
 ----------------------------------------------
-Autogenerated from chart metadata using [helm-docs v1.14.2](https://github.com/norwoodj/helm-docs/releases/v1.14.2)
+Autogenerated from chart metadata using [helm-docs v1.16.1](https://github.com/norwoodj/helm-docs/releases/v1.16.1)
