@@ -1,12 +1,12 @@
 dependencies:
 - name: cv-nextgen
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.79.8
+  version: 1.81.5
 - name: le-nextgen
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.26.4
+  version: 1.29.0
 - name: srm-ui
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.16.2
-digest: sha256:a2e5b9568528861e2cb2a5745f91e278b5794307e44c30a5c07e70c33148bc8c
-generated: "2026-11-26T14:30:12.201140928Z"
+digest: sha256:278eb7ebe5c4d4f0ad8033eaeace82b6a89bfdb832978a7b159d3c9324f95b03
+generated: "2026-12-22T06:34:20.654873401Z"
