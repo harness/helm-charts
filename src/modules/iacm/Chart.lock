@@ -1,9 +1,9 @@
 dependencies:
 - name: iac-server
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.524.11
+  version: 1.549.1
 - name: iacm-manager
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.221.3
-digest: sha256:81488e5157b0c4cf4086422d5634aebdf8598fd414932aa6643e98e9fa2c339d
-generated: "2026-11-26T14:30:08.984393524Z"
+  version: 1.237.1
+digest: sha256:c7dd26f3811c7e55f6db07b62da846ee360dc1577a991065f8434bebd018c9df
+generated: "2026-12-22T06:34:10.074965103Z"

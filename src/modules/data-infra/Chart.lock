@@ -1,18 +1,18 @@
 dependencies:
 - name: kafka-operator
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.20.3
+  version: 1.22.0
 - name: kafka-platform
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 2.13.3
+  version: 2.13.4
 - name: kafka-resources
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.119.0
+  version: 1.133.1
 - name: schema-registry
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.13.17
+  version: 1.14.4
 - name: kafka-connect-strimzi
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.130.2
-digest: sha256:d1a5a5b0c8d3528d820428908491f02dea7e2f2b60f7d6193e44ecc0e6093b3e
-generated: "2026-11-26T14:29:54.279578148Z"
+  version: 1.137.1
+digest: sha256:344bd19aaf64f74874724578557959ce4f0cb8f805468030c898c390cf9532ed
+generated: "2026-12-22T06:34:08.474842526Z"

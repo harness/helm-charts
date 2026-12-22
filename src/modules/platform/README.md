@@ -2,7 +2,7 @@
 
 Helm chart for Harness Platform
 
-![Version: 0.49.0](https://img.shields.io/badge/Version-0.49.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 1.16.1](https://img.shields.io/badge/AppVersion-1.16.1-informational?style=flat-square)
+![Version: 0.50.0](https://img.shields.io/badge/Version-0.50.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 1.16.1](https://img.shields.io/badge/AppVersion-1.16.1-informational?style=flat-square)
 
 ## Usage
 
@@ -12,7 +12,7 @@ Use the following dependency to add this chart repository to your Helm installat
 dependencies:
     - name: ccm
       repository: https://harness.github.io/helm-platform
-      version: 0.49.0
+      version: 0.50.0
 ```
 
 ## Values
@@ -28,7 +28,7 @@ dependencies:
 | access-control.jfr.image.repository | string | `"busybox"` |  |
 | access-control.jfr.image.tag | string | `"1.37.0"` |  |
 | access-control.postgresql.image.repository | string | `"harnesssecure/postgresql"` |  |
-| access-control.postgresql.image.tag | string | `"14.25-bookworm"` |  |
+| access-control.postgresql.image.tag | string | `"16.16-bookworm"` |  |
 | access-control.secrets.smpSharedKubernetesSecrets[0].keys.ACCESS_CONTROL_SECRET | string | `"jwtNextGenManagerSecret"` |  |
 | access-control.secrets.smpSharedKubernetesSecrets[0].keys.ACCESS_CONTROL_SERVICE_SECRET | string | `"jwtNextGenManagerSecret"` |  |
 | access-control.secrets.smpSharedKubernetesSecrets[0].keys.ACCOUNT_SERVICE_SECRET | string | `"jwtNextGenManagerSecret"` |  |
@@ -71,20 +71,21 @@ dependencies:
 | audit-event-streaming.secrets.smpSharedKubernetesSecrets[0].keys.PLATFORM_SECRET | string | `"jwtNextGenManagerSecret"` |  |
 | audit-event-streaming.secrets.smpSharedKubernetesSecrets[0].keys.SECRET_CONNECTOR_SERVICE_SECRET | string | `"secretConnectorServiceSecret"` |  |
 | audit-event-streaming.secrets.smpSharedKubernetesSecrets[0].secretName | string | `"harness-shared-secrets"` |  |
-| bootstrap.database.mongodb.image.repository | string | `"harnesssecure/mongo"` |  |
-| bootstrap.database.mongodb.image.tag | string | `"8.0.34-jammy"` |  |
-| bootstrap.database.mongodbupgrades.mongoFCVUpgrade.image.repository | string | `"harnesssecure/mongo"` |  |
-| bootstrap.database.mongodbupgrades.mongoFCVUpgrade.image.tag | string | `"8.0.34-jammy"` |  |
-| bootstrap.database.mongodbupgrades.removeArbiter.image.repository | string | `"harnesssecure/mongo"` |  |
-| bootstrap.database.mongodbupgrades.removeArbiter.image.tag | string | `"8.0.34-jammy"` |  |
 | bootstrap.database.postgresInitJob.image.repository | string | `"harnesssecure/postgresql"` |  |
-| bootstrap.database.postgresInitJob.image.tag | string | `"14.25-bookworm"` |  |
+| bootstrap.database.postgresInitJob.image.tag | string | `"16.16-bookworm"` |  |
 | bootstrap.database.postgresql.image.repository | string | `"harnesssecure/postgresql"` |  |
-| bootstrap.database.postgresql.image.tag | string | `"14.25-bookworm"` |  |
-| bootstrap.database.redis.metrics.image.repository | string | `"harnesssecure/redis_exporter"` |  |
-| bootstrap.database.redis.metrics.image.tag | string | `"1.94.0-jammy"` |  |
+| bootstrap.database.postgresql.image.tag | string | `"16.16-bookworm"` |  |
+| bootstrap.database.redis.initContainers.config_init.image.repository | string | `"harnesssecure/redis"` |  |
+| bootstrap.database.redis.initContainers.config_init.image.tag | string | `"7.4.12"` |  |
+| bootstrap.database.redis.redis.image.repository | string | `"harnesssecure/redis"` |  |
+| bootstrap.database.redis.redis.image.tag | string | `"7.4.12"` |  |
+| bootstrap.database.redis.sentinel.image.repository | string | `"harnesssecure/redis"` |  |
+| bootstrap.database.redis.sentinel.image.tag | string | `"7.4.12"` |  |
 | bootstrap.networking.nginx.controller.config.use-forwarded-headers | string | `"true"` |  |
 | change-data-capture.config.ENV | string | `"SMP"` |  |
+| fme-proxy.Split-Proxy-Chart.config.sealed.clientApiKeysKey | string | `"fmeProxyClientKey"` |  |
+| fme-proxy.Split-Proxy-Chart.config.sealed.secretName | string | `"harness-shared-secrets"` |  |
+| fme-proxy.Split-Proxy-Chart.config.useSealed | bool | `true` |  |
 | gateway.config.ENABLE_BEARER_CACHE | string | `"true"` |  |
 | gateway.config.ENV | string | `"SMP"` |  |
 | gateway.jfr.image.digest | string | `""` |  |
@@ -107,6 +108,28 @@ dependencies:
 | gateway.secrets.smpSharedKubernetesSecrets[0].secretName | string | `"harness-shared-secrets"` |  |
 | harness-manager.config.ENV | string | `"SMP"` |  |
 | harness-manager.config.RHS_ENABLED | string | `"true"` |  |
+| harness-manager.featureFlags.ADDITIONAL | string | `""` | Additional Feature Flag |
+| harness-manager.featureFlags.AR | string | `"HAR_UPLOAD_OPTIMIZE,HAR_TRIGGERS,HAR_SUPPORT_LOCAL_REGISTRY_AS_UPSTREAM_PROXY,HAR_ENABLED,HAR_AI_CHAT_BOT,PL_ALLOW_TO_SET_PUBLIC_ACCESS,HAR_DEPENDENCY_FIREWALL,HAR_DEPENDENCY_FIREWALL_GRAPH,HAR_CD_RUN_STEP"` | AR Feature Flags (activated when global.ar is enabled) |
+| harness-manager.featureFlags.Base | string | `"ACCOUNT_BASIC_ROLE,APPLICATION_DROPDOWN_MULTISELECT,ASYNC_ARTIFACT_COLLECTION,AUDIT_TRAIL_UI,AZURE_CLOUD_PROVIDER_VALIDATION_ON_DELEGATE,AZURE_WEBAPP,CDC_SERVICE_DASHBOARD_REVAMP_NG,CDP_AWS_SAM,CDS_ALLOW_EXPRESSION_RESOLUTION_PIPELINE_ROLLBACK,CDS_AWS_CDK,CDS_CONTAINER_STEP_GROUP,CDS_ENABLE_NEW_PARAMETER_FIELD_PROCESSOR,CDS_GET_SERVICENOW_STANDARD_TEMPLATE,CDS_GITHUB_APP_AUTHENTICATION,CDS_HELM_FETCH_CHART_METADATA_NG,CDS_HELM_MULTIPLE_MANIFEST_SUPPORT_NG,CDS_HIDE_AIDA_RCA,CDS_IMPROVED_HELM_DEPLOYMENT_TRACKING,CDS_K8S_APPLY_MANIFEST_WITHOUT_SERVICE_NG,CDS_K8S_HELM_INSTANCE_SYNC_V2_NG,CDS_METHOD_INVOCATION_NEW_FLOW_EXPRESSION_ENGINE,CDS_NG_TRIGGER_MULTI_ARTIFACTS,CDS_OrgAccountLevelServiceEnvEnvGroup,CDS_REMOVE_TIME_BUCKET_GAPFILL_QUERY,CDS_SERVERLESS_V2,CDS_SERVICENOW_REFRESH_TOKEN_AUTH,CDS_SERVICE_OVERRIDES_2_0,CDS_SHELL_VARIABLES_EXPORT,CDS_SUPPORT_EXPRESSION_REMOTE_TERRAFORM_VAR_FILES_NG,CDS_TAS_NG,CD_NG_DOCKER_ARTIFACT_DIGEST,CD_NG_DYNAMIC_PROVISIONING_ENV_V2,CD_TRIGGER_V2,CIE_HOSTED_VMS,CI_OUTPUT_VARIABLES_AS_ENV,CODE_PRINCIPALS_SCOPED_LISTING,CODE_UI_MIGRATED_VERSION,CUSTOM_DASHBOARD,CUSTOM_MANIFEST,CVNG_METRIC_THRESHOLD,CVNG_TEMPLATE_MONITORED_SERVICE,CVNG_TEMPLATE_VERIFY_STEP,CV_FEEDBACKS,DISABLE_WINRM_COMMAND_ENCODING_NG,ELK_HEALTH_SOURCE,ENABLE_CERT_VALIDATION,ENABLE_K8_BUILDS,GDS_TIME_SERIES_SAVE_PER_MINUTE,GITHUB_WEBHOOK_AUTHENTICATION,GIT_ACCOUNT_SUPPORT,GIT_SYNC_NG,GRAPHQL,HELM_CHART_AS_ARTIFACT,HOSTED_BUILDS,JIRA_INTEGRATION,LOGS_V2_247,LOG_STREAMING_INTEGRATION,NEW_DEPLOYMENT_FREEZE,NG_CG_TASK_ASSIGNMENT_ISOLATION,NG_EXECUTION_INPUT,NG_HARNESS_APPROVAL,NG_SVC_ENV_REDESIGN,NG_TEMPLATES,NG_TEMPLATE_GITX,PIE_GIT_BI_DIRECTIONAL_SYNC,PIE_REVERSE_STAGE_ORDER_IN_POST_EXECUTION_ROLLBACK,PIE_STATIC_YAML_SCHEMA,PL_DISCOVERY_ENABLE,PL_FORCE_DELETE_CONNECTOR_SECRET,PL_MOVE_AZURE_ARM,PL_MOVE_PROJECTS_ACROSS_ORGS_DELEGATE,PL_MOVE_PROJECTS_BLOCK_EXECUTION,PL_MOVE_PROJECTS_CLOUD_FORMATION,PL_MOVE_PROJECTS_GITXWEBHOOK,PL_MOVE_PROJECTS_GRAPH_DELETE_EVENTS,PL_MOVE_PROJECTS_K8STRAFFICROUTINGINFO,PL_MOVE_PROJECTS_LICENSE_USAGE_DASHBOARDS,PL_MOVE_PROJECTS_OVERVIEW_DASHBOARDS,PL_MOVE_PROJECTS_PIPELINE_PMS,PL_MOVE_PROJECTS_STAND_ALONE_TRAFFIC_SHIFT_ROLLBACK_INFO,PL_MOVE_PROJECTS_TERRAFORM_TERRAGRUNT_CONFIG,PL_USE_SCOPE_INFO_FOR_CONNECTOR_ENTITY,PL_USE_SCOPE_INFO_FOR_CONNECTOR_ENTITY_V2,PL_USE_SCOPE_INFO_FOR_CONNECTOR_NG_HOST_ENTITY,PL_USE_SCOPE_INFO_FOR_DEPLOYMENT_STAGE_PLAN_CREATION_ENTITY,PL_USE_SCOPE_INFO_FOR_DEPLOYMENT_SUMMARY_ENTITY,PL_USE_SCOPE_INFO_FOR_ENV_ENTITY,PL_USE_SCOPE_INFO_FOR_ENV_GRP_ENTITY,PL_USE_SCOPE_INFO_FOR_INVITE_ENTITY,PL_USE_SCOPE_INFO_FOR_POLLING_DOCUMENT_ENTITY,PL_USE_SCOPE_INFO_FOR_TOKEN_ENTITY,PL_USE_SCOPE_INFO_FOR_USER_GROUP_ENTITY,PL_USE_SCOPE_INFO_FOR_USER_MEMBERSHIP_ENTITY,POLLING_INTERVAL_CONFIGURABLE,POST_PROD_ROLLBACK,RESOLVE_DEPLOYMENT_TAGS_BEFORE_EXECUTION,RESOURCE_CONSTRAINT_SCOPE_PIPELINE_ENABLED,SERVICE_DASHBOARD_V2,SKIP_ADDING_TRACK_LABEL_SELECTOR_IN_ROLLING,SPG_SIDENAV_COLLAPSE,SRM_ENABLE_HEALTHSOURCE_CLOUDWATCH_METRICS,SRM_HOST_SAMPLING_ENABLE,SRM_MICRO_FRONTEND,STACKDRIVER_SERVICEGUARD,TERRAFORM_AWS_CP_AUTHENTICATION,TIME_SERIES_SERVICEGUARD_V2,TIME_SERIES_WORKFLOW_V2,UPGRADE_JRE,USE_K8S_API_FOR_STEADY_STATE_CHECK,WEBHOOK_TRIGGER_AUTHORIZATION,HARNESS_TOKEN_INJECT,UDP_ENABLE_DASHBOARDS_2_0,UDP_DISABLE_DASHBOARDS_DATA_EXPORT,UDP_LOOKER_ENABLED"` | Base flags for all modules(enabled by Default) |
+| harness-manager.featureFlags.CCM | string | `""` | CCM Feature Flags (activated when global.ccm is enabled) |
+| harness-manager.featureFlags.CD | string | `"CDS_AUTO_APPROVAL,CDS_NG_TRIGGER_SELECTIVE_STAGE_EXECUTION,CDS_MOVE_PROJECT_ACROSS_ORGS_INSTANCE_NG_ENTITY,CDS_MOVE_PROJECT_ACROSS_ORGS_SERVICE_OVERRIDES_ENTITY,CDS_TERRAFORM_TERRAGRUNT_ENTITY_ID_V2_SUPPORT"` | CD Feature Flags (activated when global.cd is enabled) |
+| harness-manager.featureFlags.CDB | string | `"NG_DASHBOARDS"` | Custom Dashboard Flags (activated when global.dashboards is enabled) |
+| harness-manager.featureFlags.CHAOS | string | `"CHAOS_ENABLED"` | CHAOS Feature Flags (activated when global.chaos is enabled) |
+| harness-manager.featureFlags.CI | string | `"CI_INDIRECT_LOG_UPLOAD"` | CI Feature Flags (activated when global.ci is enabled) |
+| harness-manager.featureFlags.CODE | string | `"CODE_ENABLED,CODE_ENABLE_MFE_V2"` | CODE Feature Flags (activated when global.code is enabled) |
+| harness-manager.featureFlags.DBOPS | string | `"DBOPS_ENABLED,CDS_NAV_2_0"` | DBOPS Feature Flag (activated when global.dbops is enabled) |
+| harness-manager.featureFlags.FF | string | `"CFNG_ENABLED, FFM_ENABLE_FF_MODULE"` | FF Feature Flags (activated when global.ff is enabled) |
+| harness-manager.featureFlags.GENAI | string | `"ML_ENABLE_AI_AGENTS"` | GENAI Feature Flags (activated when global.genai is enabled) |
+| harness-manager.featureFlags.GitOps | string | `"GITOPS_ONPREM_ENABLED,CUSTOM_ARTIFACT_NG,SERVICE_DASHBOARD_V2,OPTIMIZED_GIT_FETCH_FILES,MULTI_SERVICE_INFRA,ENV_GROUP,NG_SVC_ENV_REDESIGN,GITOPS_ORG_LEVEL"` | GitOps Feature Flags (activated when global.gitops is enabled) |
+| harness-manager.featureFlags.IDP | string | `"IDP_ENABLED,IDP_UI_API_BASED_RESTART"` | IDP Feature Flags |
+| harness-manager.featureFlags.LICENSE | string | `"NG_LICENSES_ENABLED,VIEW_USAGE_ENABLED"` | Licensing flags |
+| harness-manager.featureFlags.NG | string | `"ENABLE_DEFAULT_NG_EXPERIENCE_FOR_ONPREM,NEXT_GEN_ENABLED,NEW_LEFT_NAVBAR_SETTINGS,SPG_SIDENAV_COLLAPSE,PL_ENABLE_JIT_USER_PROVISION,CDS_NAV_2_0,PL_HIDE_ACCOUNT_EDITION_UI"` | NG Specific Feature Flags(activated when global.ng is enabled) |
+| harness-manager.featureFlags.OPA | string | `"OPA_PIPELINE_GOVERNANCE,OPA_GIT_GOVERNANCE"` | OPA (activated when global.opa is enabled) |
+| harness-manager.featureFlags.SAMLAutoAccept | string | `"AUTO_ACCEPT_SAML_ACCOUNT_INVITES,PL_NO_EMAIL_FOR_SAML_ACCOUNT_INVITES"` | AutoAccept Feature Flags |
+| harness-manager.featureFlags.SDM | string | `"PL_DISCOVERY_ENABLE"` | - ServiceDiscoveryManager Feature Flags |
+| harness-manager.featureFlags.SRM | string | `"CVNG_ENABLED"` | SRM Flags (activated when global.srm is enabled) |
+| harness-manager.featureFlags.SSCA | string | `"SSCA_ENABLED,DEBEZIUM_ENABLED,SSCA_CDC_KAFKA_COMPONENT_METADATA,SSCA_CDC_KAFKA_INSTANCE_NG,SSCA_LICENSE_FAMILY_CLASSIFICATION,SCS_COMPONENT_ENRICHMENT"` | SSCA Feature Flags (activated when global.ssca is enabled) |
+| harness-manager.featureFlags.STO | string | `"STO_BASELINE_REGEX,STO_STEP_PALETTE_BURP_ENTERPRISE,STO_STEP_PALETTE_CODEQL,STO_STEP_PALETTE_FOSSA,STO_STEP_PALETTE_GIT_LEAKS,STO_STEP_PALETTE_SEMGREP,STO_JIRA_PHASE_1"` | STO Feature Flags (activated when global.sto is enabled) |
 | harness-manager.jfr.image.digest | string | `""` |  |
 | harness-manager.jfr.image.registry | string | `"docker.io"` |  |
 | harness-manager.jfr.image.repository | string | `"busybox"` |  |
@@ -334,4 +357,4 @@ dependencies:
 | template-service.secrets.smpSharedKubernetesSecrets[0].secretName | string | `"harness-shared-secrets"` |  |
 
 ----------------------------------------------
-Autogenerated from chart metadata using [helm-docs v1.14.2](https://github.com/norwoodj/helm-docs/releases/v1.14.2)
+Autogenerated from chart metadata using [helm-docs v1.16.1](https://github.com/norwoodj/helm-docs/releases/v1.16.1)
