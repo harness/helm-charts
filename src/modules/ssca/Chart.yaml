@@ -4,19 +4,19 @@ dependencies:
 - condition: global.ssca.enabled
   name: ssca-manager
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.78.8
+  version: 1.80.7
 - condition: global.ssca.enabled
   name: ssca-ui
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 0.64.1
+  version: 0.64.2
 - condition: global.ssca.enabled
   name: component-service
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.27.5
+  version: 1.29.1
 - condition: global.ssca.enabled
   name: component-analysis-service
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.25.5
+  version: 1.26.1
 description: A Helm chart for Harness SSCA
 name: ssca
 type: application
