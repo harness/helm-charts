@@ -3,25 +3,25 @@ appVersion: 1.546.0
 dependencies:
 - name: event-service
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.28.2
+  version: 1.27.3
 - name: anomaly-detection
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.42.5
+  version: 1.41.2
 - name: cloud-info
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.27.0
+  version: 1.24.0
 - name: telescopes
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.19.0
+  version: 1.16.0
 - name: batch-processing
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.108.9
+  version: 1.112.7
 - name: ng-ce-ui
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.106.5
+  version: 1.110.0
 - name: ce-nextgen
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.110.10
+  version: 1.114.3
 description: A Helm chart for Harness Cloud Cost Management (CCM) module
 name: ccm
 type: application
