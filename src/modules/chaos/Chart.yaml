@@ -6,7 +6,7 @@ dependencies:
   version: 1.114.7
 - name: chaos-web
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.114.1
+  version: 1.114.3
 - name: chaos-k8s-ifs
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.114.9
@@ -34,4 +34,4 @@ dependencies:
 description: A Helm chart for harness chaos module
 name: chaos
 type: application
-version: 0.50.0
+version: 0.50.1
