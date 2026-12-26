@@ -4,23 +4,23 @@ dependencies:
 - condition: global.unified-data-platform.enabled
   name: config-service
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 0.1.214
+  version: 0.1.220
 - condition: global.unified-data-platform.enabled
   name: schema-service
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 0.34.7
+  version: 0.37.0
 - condition: global.unified-data-platform.enabled
   name: onboarding-service
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 0.15.58
+  version: 0.15.134
 - condition: global.unified-data-platform.enabled
   name: query-service
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 0.96.3
+  version: 0.101.2
 - condition: global.unified-data-platform.enabled
   name: dashboard-ui
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.125.0
+  version: 1.136.1
 description: A Helm chart for Harness Unified Data Platform (UDP) services
 name: unified-data-platform
 type: application
