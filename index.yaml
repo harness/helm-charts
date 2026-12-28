@@ -3266,6 +3266,47 @@ entries:
   chaos:
   - apiVersion: v2
     appVersion: 0.6.0
+    created: "2026-12-28T07:07:00.575280959Z"
+    dependencies:
+    - name: chaos-manager
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.114.7
+    - name: chaos-web
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.114.3
+    - name: chaos-k8s-ifs
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.114.9
+    - name: chaos-linux-ifs
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.114.3
+    - name: chaos-linux-ifc
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.114.2
+    - name: chaos-crd
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.82.0
+    - name: chaos-machine-ifs
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.114.2
+    - name: chaos-machine-ifc
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.114.1
+    - name: load-test-manager
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.114.2
+    - name: rt-agent
+      repository: oci://harness0.harness.io/oci/harness-helm-artifacts
+      version: 1.114.2
+    description: A Helm chart for harness chaos module
+    digest: dbcd7147573af9eefcf70f7bc3c5c2969aa4577b3c9da0cf78505fcf829b9160
+    name: chaos
+    type: application
+    urls:
+    - https://github.com/harness/helm-charts/releases/download/chaos-0.50.1/chaos-0.50.1.tgz
+    version: 0.50.1
+  - apiVersion: v2
+    appVersion: 0.6.0
     created: "2026-12-22T06:46:30.767179011Z"
     dependencies:
     - name: chaos-manager
@@ -41708,4 +41749,4 @@ entries:
     urls:
     - https://github.com/harness/helm-charts/releases/download/unified-data-platform-0.47.0/unified-data-platform-0.47.0.tgz
     version: 0.47.0
-generated: "2026-12-22T07:04:32.107469812Z"
+generated: "2026-12-28T07:07:03.550138343Z"
