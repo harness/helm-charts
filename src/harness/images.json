@@ -65,7 +65,7 @@
       "name": "harness-operator",
       "description": "Harness Operator",
       "images": [
-        "docker.io/harnesssecure/tiw-airgap:0.50.0",
+        "docker.io/harnesssecure/tiw-airgap:0.50.1",
         "docker.io/harnesssecure/platform-installer-min:1.0.12"
       ]
     },
@@ -268,7 +268,7 @@
         "docker.io/harnesssecure/smp-chaos-linux-infra-controller-signed:1.114.2",
         "docker.io/harnesssecure/smp-chaos-linux-infra-server-signed:1.114.3",
         "docker.io/harnesssecure/smp-chaos-manager-signed:1.114.7",
-        "docker.io/harnesssecure/smp-chaos-web-signed:1.114.1",
+        "docker.io/harnesssecure/smp-chaos-web-signed:1.114.3",
         "docker.io/harness/source-probe:1.114.2",
         "docker.io/harnesssecure/smp-chaos-bg-processor-signed:1.114.7",
         "docker.io/harnesssecure/chaos-machine-ifc-signed:1.114.1",

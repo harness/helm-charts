@@ -4,7 +4,7 @@ This readme provides the basic instructions to deploy Harness using a Helm chart
 
 Helm Chart for deploying Harness.
 
-![Version: 0.50.0](https://img.shields.io/badge/Version-0.50.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 1.0.80917](https://img.shields.io/badge/AppVersion-1.0.80917-informational?style=flat-square)
+![Version: 0.50.1](https://img.shields.io/badge/Version-0.50.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 1.0.80917](https://img.shields.io/badge/AppVersion-1.0.80917-informational?style=flat-square)
 
 For full release notes, go to [Self-Managed Enterprise Edition release notes](https://developer.harness.io/release-notes/self-managed-enterprise-edition).
 
@@ -135,7 +135,7 @@ docker.io/harnesssecure/upgrader:1.12.0
 docker.io/harnesssecure/upgrader:1.12.0-fips
 
 ## Harness Operator
-docker.io/harnesssecure/tiw-airgap:0.50.0
+docker.io/harnesssecure/tiw-airgap:0.50.1
 docker.io/harnesssecure/platform-installer-min:1.0.12
 
 ### Dashboard
@@ -290,7 +290,7 @@ docker.io/harnesssecure/smp-chaos-k8s-ifs-signed:1.114.9
 docker.io/harnesssecure/smp-chaos-linux-infra-controller-signed:1.114.2
 docker.io/harnesssecure/smp-chaos-linux-infra-server-signed:1.114.3
 docker.io/harnesssecure/smp-chaos-manager-signed:1.114.7
-docker.io/harnesssecure/smp-chaos-web-signed:1.114.1
+docker.io/harnesssecure/smp-chaos-web-signed:1.114.3
 docker.io/harnesssecure/source-probe:1.114.2
 docker.io/harnesssecure/smp-chaos-bg-processor-signed:1.114.7
 docker.io/harnesssecure/chaos-machine-ifc-signed:1.114.1
