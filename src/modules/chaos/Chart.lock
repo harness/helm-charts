@@ -4,7 +4,7 @@ dependencies:
   version: 1.114.7
 - name: chaos-web
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
-  version: 1.114.1
+  version: 1.114.3
 - name: chaos-k8s-ifs
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.114.9
@@ -29,5 +29,5 @@ dependencies:
 - name: rt-agent
   repository: oci://harness0.harness.io/oci/harness-helm-artifacts
   version: 1.114.2
-digest: sha256:9d531d7ef82b1e795ea8e262f5abd5d1da98db2be5416b5b08dee9293ad2211b
-generated: "2026-12-22T06:34:26.567395535Z"
+digest: sha256:bb028b9940408cdc8020a8027f4da3c14581ab3fbaf9694414ad866087d95a54
+generated: "2026-12-28T06:54:59.776076468Z"
