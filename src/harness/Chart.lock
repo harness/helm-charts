@@ -10,7 +10,7 @@ dependencies:
   version: 0.50.0
 - name: chaos
   repository: https://harness.github.io/helm-charts
-  version: 0.50.0
+  version: 0.50.1
 - name: ci
   repository: https://harness.github.io/helm-charts
   version: 0.50.0
@@ -50,5 +50,5 @@ dependencies:
 - name: genai
   repository: https://harness.github.io/helm-charts
   version: 0.50.0
-digest: sha256:629b33f3429f0d8c20fdd86b3622111267904b7576b2900f63c6e2e220ff2eba
-generated: "2026-12-22T06:55:13.707972557Z"
+digest: sha256:b819cf9cb35512e598bfb1004ca69dc687de62247625337e736274a32074f7c1
+generated: "2026-12-28T07:13:58.675452044Z"
